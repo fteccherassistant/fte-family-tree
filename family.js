@@ -80,179 +80,151 @@
     const patAnc = dad ? ancestorsOf(dad) : new Set();
     const matAnc = mom ? ancestorsOf(mom) : new Set();
 
-    const birthFam = {};
-    G.families.forEach(f => (f.kids || []).forEach(k => { if (!birthFam[k]) birthFam[k] = f; }));
-    const couplePrimary = (a, b) => {
-      if (!b) return a;
-      if (a === dad || b === dad) return dad;
-      const aP = (G.parents[a] || []).length, bP = (G.parents[b] || []).length;
-      if (aP && !bP) return a;
-      if (bP && !aP) return b;
-      if (patAnc.has(a) && !patAnc.has(b)) return a;
-      if (patAnc.has(b) && !patAnc.has(a)) return b;
-      return index.get(a) <= index.get(b) ? a : b;
+    // Ancestor-first layout. The father's side fills the left half and the
+    // mother's side the right half. Each direct ancestor sits at the inner edge
+    // of its own region, with its brothers and sisters (and their families)
+    // toward the outside and its parents above. Rows are then packed so nobody
+    // overlaps, keeping that left-to-right order, and nudged to sit near their
+    // parents and children.
+    const UNIT_GAP = GAP / SLOT;
+    const line = new Set();
+    const addLine = id => { if (!id || line.has(id)) return; line.add(id); (G.parents[id] || []).forEach(addLine); };
+    addLine(focus);
+    const lineChildOf = {};
+    line.forEach(id => (G.parents[id] || []).forEach(p => { if (!lineChildOf[p]) lineChildOf[p] = id; }));
+    const parentPair = id => {
+      const ps = G.parents[id] || [];
+      const f = ps.find(p => PEOPLE[p] && PEOPLE[p].gender === 'M') || ps[0] || null;
+      const m = ps.find(p => p !== f) || null;
+      return [f, m];
     };
-    const birthPrimary = id => {
-      const f = birthFam[id];
-      if (!f) return null;
-      return couplePrimary(f.a, f.b);
+    const coParent = p => { const c = lineChildOf[p]; return c ? (G.parents[c] || []).find(q => q !== p) || null : null; };
+    const extrasOf = p => (G.spouses[p] || []).filter(s => s !== coParent(p) && !line.has(s));
+    const collaterals = p => (G.siblings[p] || []).filter(s => !line.has(s));
+
+    // Down-blocks: a relative, their partners, and their descendants.
+    const claimed = new Set(line);
+    const downBlock = s => {
+      const mk = id => {
+        claimed.add(id);
+        const ps = (G.spouses[id] || []).filter(sp => !claimed.has(sp));
+        ps.forEach(sp => claimed.add(sp));
+        // One partner sits to the right; with two or more the person sits between the first two.
+        const members = ps.length >= 2 ? [ps[0], id, ...ps.slice(1)] : [id, ...ps];
+        const kids = [];
+        members.forEach(m => (G.children[m] || []).forEach(k => { if (!claimed.has(k)) kids.push(mk(k)); }));
+        return { members, kids };
+      };
+      const root = mk(s);
+      const meas = n => {
+        n.kids.forEach(meas);
+        const pW = n.members.length;
+        const cW = n.kids.reduce((t, k) => t + k.w, 0) + Math.max(0, n.kids.length - 1) * UNIT_GAP;
+        n.w = Math.max(pW, cW);
+      };
+      meas(root);
+      return root;
+    };
+    const blockCache = {};
+    const blocksOf = p => {
+      if (!blockCache[p]) blockCache[p] = collaterals(p).filter(s => !claimed.has(s)).map(downBlock);
+      return blockCache[p];
+    };
+    const blocksWidth = bs => bs.reduce((t, b) => t + b.w, 0) + bs.length * UNIT_GAP;
+
+    const R = {};
+    const regionW = p => {
+      if (R[p] !== undefined) return R[p];
+      const own = 1 + extrasOf(p).length + blocksWidth(blocksOf(p));
+      const [f, m] = parentPair(p);
+      const par = (f ? regionW(f) : 0) + (m ? regionW(m) : 0);
+      return (R[p] = Math.max(own, par));
     };
 
-    // One node per primary person. Spouses sit beside them. Children keep data.js order.
-    const isSecondaryOnly = id => {
-      const fams = G.families.filter(f => f.a === id || f.b === id);
-      if (!fams.length) return false;
-      return fams.every(f => f.b && couplePrimary(f.a, f.b) !== id);
+    const dx = {};          // desired x, in slots
+    const units = [];       // people who must stay side by side, left to right
+    const placeBlock = (n, left) => {
+      const pW = n.members.length;
+      const cW = n.kids.reduce((t, k) => t + k.w, 0) + Math.max(0, n.kids.length - 1) * UNIT_GAP;
+      const mLeft = left + (n.w - pW) / 2;
+      n.members.forEach((id, i) => { dx[id] = mLeft + i + 0.5; });
+      units.push(n.members.slice());
+      let c = left + (n.w - cW) / 2;
+      n.kids.forEach(k => { placeBlock(k, c); c += k.w + UNIT_GAP; });
     };
-    // Someone who is the secondary partner in any couple joins that partner's
-    // node. Their own other partners (where they are primary) come along.
-    const isSecondary = id => isSecondaryOnly(id) || G.families.some(f => f.b && (f.a === id || f.b === id) && couplePrimary(f.a, f.b) !== id);
-    const nodeOf = {};
-    const makeNode = id => {
-      if (nodeOf[id]) return nodeOf[id];
-      const spouses = [];
-      G.families.forEach(f => {
-        if (f.b && couplePrimary(f.a, f.b) === id) {
-          const other = f.a === id ? f.b : f.a;
-          if (!spouses.includes(other)) spouses.push(other);
-        }
-      });
-      spouses.sort((a, b) => index.get(a) - index.get(b));
-      let members;
-      // Two partners sit either side; any further partners continue to the right.
-      if (spouses.length >= 2) members = [spouses[0], id, ...spouses.slice(1)];
-      else if (spouses.length === 1) members = index.get(spouses[0]) < index.get(id) ? [spouses[0], id] : [id, spouses[0]];
-      else members = [id];
-      const kids = [];
-      const heads = [id];
-      spouses.slice().forEach(sp => {
-        G.families.forEach(f => {
-          if (f.b && (f.a === sp || f.b === sp) && couplePrimary(f.a, f.b) === sp) {
-            const other = f.a === sp ? f.b : f.a;
-            if (!members.includes(other)) members.push(other);
-          }
-        });
-        heads.push(sp);
-      });
-      G.families.forEach(f => {
-        if (!f.b && heads.includes(f.a)) kids.push(...f.kids);
-        else if (f.b && heads.includes(couplePrimary(f.a, f.b))) kids.push(...f.kids);
-      });
-      const node = { id, members, kids: [], kidIds: kids };
-      nodeOf[id] = node;
-      members.forEach(m => { if (m !== id) nodeOf[m] = node; });
-      return node;
+    const alloc = (p, side, a) => {
+      const w = regionW(p);
+      const ex = extrasOf(p);
+      const bs = blocksOf(p);
+      if (side === 'L') {
+        dx[p] = a + w - 0.5;
+        ex.forEach((e, i) => { dx[e] = dx[p] - 1 - i; });
+        let cur = dx[p] - 0.5 - ex.length - UNIT_GAP;
+        bs.forEach(b => { cur -= b.w; placeBlock(b, cur); cur -= UNIT_GAP; });
+      } else {
+        dx[p] = a + 0.5;
+        ex.forEach((e, i) => { dx[e] = dx[p] + 1 + i; });
+        let cur = dx[p] + 0.5 + ex.length + UNIT_GAP;
+        bs.forEach(b => { placeBlock(b, cur); cur += b.w + UNIT_GAP; });
+      }
+      placeParents(p, side, a, w);
     };
-    G.ids.forEach(id => { if (!isSecondary(id) && !nodeOf[id]) makeNode(id); });
-    Object.values(nodeOf).forEach(node => {
-      if (node._wired) return;
-      node._wired = true;
-      const seen = new Set();
-      node.kidIds.forEach(k => {
-        const child = nodeOf[k];
-        if (child && child !== node && !seen.has(child)) { seen.add(child); node.kids.push(child); }
-      });
+    const placeParents = (p, side, a, w) => {
+      const [f, m] = parentPair(p);
+      if (!f && !m) return;
+      const pw = (f ? regionW(f) : 0) + (m ? regionW(m) : 0);
+      const start = side === 'L' ? a + w - pw : a;
+      if (f) alloc(f, 'L', start);
+      if (m) alloc(m, 'R', start + (f ? regionW(f) : 0));
+      units.push([...(f ? extrasOf(f).slice().reverse() : []), ...(f ? [f] : []), ...(m ? [m] : []), ...(m ? extrasOf(m) : [])]);
+    };
+    // The focus person and their brothers and sisters, centered under the parents.
+    const [fF, fM] = parentPair(focus);
+    const boundary = fF ? regionW(fF) : 0;
+    const sibship = [focus, ...collaterals(focus)];
+    sibship.forEach(s => claimed.delete(s));
+    const sibBlocks = [...collaterals(focus).map(downBlock), downBlock(focus)];
+    let cur = boundary - blocksWidth(sibBlocks) / 2;
+    sibBlocks.forEach(b => { placeBlock(b, cur); cur += b.w + UNIT_GAP; });
+    placeParents(focus, 'C', 0, (fF ? regionW(fF) : 0) + (fM ? regionW(fM) : 0));
+    // Anyone not reached (not connected to the focus line) goes at the far right.
+    let far = Math.max(0, ...Object.values(dx)) + 2;
+    G.ids.forEach(id => {
+      if (dx[id] !== undefined) return;
+      const b = downBlock(id);
+      placeBlock(b, far); far += b.w + UNIT_GAP;
     });
-    const nodes = [...new Set(Object.values(nodeOf))];
-    const roots = nodes.filter(n => !birthPrimary(n.id) || !nodeOf[birthPrimary(n.id)] || nodeOf[birthPrimary(n.id)] === n);
 
-    const measure = node => {
-      node.kids.forEach(measure);
-      const pW = node.members.length * SLOT;
-      if (!node.kids.length) { node.w = pW; node.pad = 0; return; }
-      let cursor = 0;
-      node.kids.forEach(k => { k.off = cursor; cursor += k.w + GAP; });
-      const cW = cursor - GAP;
-      if (cW <= pW) {
-        const extra = (pW - cW) / 2;
-        node.kids.forEach(k => { k.off += extra; });
-        node.w = pW; node.pad = 0;
-      } else {
-        node.w = cW; node.pad = (cW - pW) / 2;
-      }
-    };
-    const x = {};
-    const assign = (node, left) => {
-      node.members.forEach((id, i) => { x[id] = left + node.pad + SLOT / 2 + i * SLOT; });
-      node.kids.forEach(k => assign(k, left + k.off));
-    };
-    // Place the focus line first (paternal ancestors through the father), then
-    // attach every other tree beside the spouse who joins it, so maternal
-    // ancestors sit to the right and branches stay contiguous.
-    const containsFocusLine = node => {
-      const seen = new Set();
-      const walk = n => {
-        if (!n || seen.has(n)) return false;
-        seen.add(n);
-        if (n.members.includes(focus) || n.members.includes(dad)) return true;
-        return n.kids.some(walk);
-      };
-      return walk(node);
-    };
-    roots.forEach(measure);
-    const focusRoots = roots.filter(containsFocusLine).sort((a, b) => index.get(a.id) - index.get(b.id));
-    const otherRoots = roots.filter(n => !focusRoots.includes(n)).sort((a, b) => index.get(a.id) - index.get(b.id));
-    let cursor = 0;
-    focusRoots.forEach(n => { assign(n, cursor); cursor += n.w + GAP; });
-    const placed = new Set(Object.keys(x));
-    const shiftTree = (node, delta) => {
-      const seen = new Set();
-      const walk = n => {
-        if (!n || seen.has(n)) return;
-        seen.add(n);
-        n.members.forEach(id => { if (x[id] !== undefined) x[id] += delta; });
-        n.kids.forEach(walk);
-      };
-      walk(node);
-    };
-    const attach = node => {
-      assign(node, 0);
-      const link = node.members.find(id => (G.spouses[id] || []).some(s => placed.has(s)));
-      if (link) {
-        const partner = G.spouses[link].find(s => placed.has(s));
-        const want = x[partner] + (index.get(link) < index.get(partner) ? -SLOT : SLOT);
-        shiftTree(node, want - x[link]);
-      } else {
-        const min = Math.min(...node.members.map(id => x[id]));
-        const right = Math.max(...Object.values(x), 0);
-        shiftTree(node, right + GAP + SLOT - min);
-      }
-      node.members.forEach(id => placed.add(id));
-      const addKids = n => { n.members.forEach(id => placed.add(id)); n.kids.forEach(addKids); };
-      addKids(node);
-    };
-    otherRoots.forEach(attach);
-    G.ids.forEach(id => { if (x[id] === undefined) x[id] = cursor; });
-    // Keep partners adjacent and stop people from sitting on top of each other.
+    // Pack each row: keep the order, remove overlaps, stay close to the plan.
     const genKeys = [...new Set(Object.values(gen))].sort((a, b) => b - a);
-    genKeys.forEach(g => {
-      const row = G.ids.filter(id => gen[id] === g);
-      const seen = new Set();
-      const blocks = [];
-      row.forEach(id => {
-        if (seen.has(id)) return;
-        const block = [];
-        const st = [id];
-        while (st.length) {
-          const n = st.pop();
-          if (seen.has(n) || gen[n] !== g) continue;
-          seen.add(n); block.push(n);
-          (G.spouses[n] || []).forEach(s => { if (gen[s] === g) st.push(s); });
-        }
-        block.sort((a, b) => x[a] - x[b]);
-        blocks.push(block);
-      });
-      blocks.sort((a, b) => x[a[0]] - x[b[0]]);
-      for (let i = 1; i < blocks.length; i++) {
-        const prevRight = Math.max(...blocks[i - 1].map(id => x[id]));
-        const left = Math.min(...blocks[i].map(id => x[id]));
-        const need = prevRight + SLOT;
-        if (left < need - 0.1) {
-          const delta = need - left;
-          for (let j = i; j < blocks.length; j++) blocks[j].forEach(id => { x[id] += delta; });
-        }
-      }
+    const rowUnits = {};
+    units.forEach(u => { const g = gen[u[0]]; (rowUnits[g] = rowUnits[g] || []).push(u); });
+    const xs = {};
+    const center = u => u.reduce((t, id) => t + xs[id], 0) / u.length;
+    const pack = (g, want) => {
+      const us = rowUnits[g] || [];
+      const centers = packBlocks(us.map(want), us.map(u => u.length), UNIT_GAP);
+      us.forEach((u, i) => u.forEach((id, j) => { xs[id] = centers[i] - u.length / 2 + j + 0.5; }));
+    };
+    Object.keys(rowUnits).forEach(g => {
+      rowUnits[g].sort((u, v) => u.reduce((t, id) => t + dx[id], 0) / u.length - v.reduce((t, id) => t + dx[id], 0) / v.length);
+      pack(g, u => u.reduce((t, id) => t + dx[id], 0) / u.length);
     });
+    const mean = arr => arr.reduce((t, v) => t + v, 0) / arr.length;
+    for (let it = 0; it < 12; it++) {
+      // Bottom-up: couples above the middle of their children.
+      [...genKeys].reverse().forEach(g => pack(g, u => {
+        const kids = [...new Set(u.flatMap(id => G.children[id] || []))].filter(k => xs[k] !== undefined);
+        return kids.length ? mean(kids.map(k => xs[k])) : center(u);
+      }));
+      // Top-down: children under their parents.
+      genKeys.forEach(g => pack(g, u => {
+        const ps = [...new Set(u.flatMap(id => G.parents[id] || []))].filter(p => xs[p] !== undefined && !u.includes(p));
+        return ps.length ? mean(ps.map(p => xs[p])) : center(u);
+      }));
+    }
+    const x = {};
+    G.ids.forEach(id => { x[id] = Math.round(xs[id] * SLOT); });
     const compact = () => {
       const all = [...new Set(Object.values(x).map(v => Math.round(v)))].sort((a, b) => a - b);
       const maxGap = SLOT * 1.6;
@@ -464,8 +436,18 @@
       if (y > ceiling) y = ceiling;
       const stem = Math.max(...list.map(r => r.kids.stemTop));
       if (y < stem + 8) y = stem + 8;
+      // Families whose bars would overlap get their own lane, so it stays
+      // clear which children belong to which couple.
+      const LANE = opts.lane == null ? 16 : opts.lane;
+      const lanes = [];
+      list.slice().sort((p, q) => p.kids.lo - q.kids.lo).forEach(r => {
+        let li = lanes.findIndex(hi => r.kids.lo > hi + 6);
+        if (li < 0) { li = lanes.length; lanes.push(-Infinity); }
+        lanes[li] = r.kids.hi;
+        r.kids.lane = li;
+      });
       list.forEach(r => {
-        r.kids.bus = y;
+        r.kids.bus = Math.min(y + r.kids.lane * LANE, ceiling);
         r.kids.d = familyBusPath(r.kids);
       });
     });
