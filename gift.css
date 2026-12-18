@@ -1,0 +1,7 @@
+.print-only { display: none; }
+@media print {
+  .print-only { display: block; text-align: center; color: #1f2328; }
+  #printTitle { font: 600 28px Georgia, "Times New Roman", serif; margin: 0; }
+  #printDek { margin: 4px 0 10px; font-size: 14px; }
+  @page { size: landscape; margin: 10mm; }
+}

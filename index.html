@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f4ef">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('ft-theme');
+      document.documentElement.dataset.theme = saved === 'dark' || saved === 'light' ? saved : 'light';
+    } catch (e) { document.documentElement.dataset.theme = 'light'; }
+  })();
+</script>
+<meta name="description" content="The Eccher family tree: ten generations, searchable, with a relationship finder.">
+<title>Eccher Family Tree</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232f6f4f'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='white' font-family='Georgia'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar" role="banner">
+  <div class="brand">
+    <h1>Eccher Family Tree</h1>
+    <p id="subtitle">Loading…</p>
+  </div>
+  <div class="search" role="search">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="search" type="search" placeholder="Search family…" autocomplete="off" aria-label="Search family members" aria-controls="results" aria-expanded="false" role="combobox">
+    <kbd class="hint">/</kbd>
+    <ul id="results" role="listbox" hidden></ul>
+  </div>
+  <nav class="actions" aria-label="Views and tools">
+    <div class="seg" role="group" aria-label="View">
+      <button id="viewTree" class="on" aria-pressed="true">Tree</button>
+      <button id="viewList" aria-pressed="false">List</button>
+    </div>
+    <button id="relBtn" class="btn" title="How are we related?"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="3"/><circle cx="18" cy="17" r="3"/><path d="M8.5 9.5 15.5 14.5"/></svg><span>Related?</span></button>
+    <button id="labelBtn" class="btn" aria-pressed="true" title="Show or hide relationship labels">Labels</button>
+    <button id="themeBtn" class="btn icon" aria-label="Toggle dark mode" title="Dark mode"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+    <button id="moreBtn" class="btn icon" aria-label="More" aria-haspopup="menu" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></button>
+    <div id="moreMenu" class="menu" role="menu" hidden>
+      <button role="menuitem" id="mLabels">Hide relationship labels</button>
+      <button role="menuitem" id="mShare">Share link to this view</button>
+      <button role="menuitem" id="mPrint">Print whole tree</button>
+      <button role="menuitem" id="mSvg">Download tree as image (SVG)</button>
+      <button role="menuitem" id="mHelp">Keyboard &amp; gestures</button>
+    </div>
+  </nav>
+</header>
+
+<main id="stage" aria-label="Family tree">
+  <svg id="svg" role="img" aria-labelledby="svgTitle">
+    <title id="svgTitle">Eccher family tree diagram. Use the List view or search for an accessible version.</title>
+    <g id="viewport"><g id="genBands"></g><g id="edges"></g><g id="nodes"></g></g>
+  </svg>
+  <section id="list" class="list" hidden aria-label="Family by generation"></section>
+
+  <div class="zoom" role="group" aria-label="Zoom">
+    <button id="zIn" aria-label="Zoom in">+</button>
+    <button id="zOut" aria-label="Zoom out">&minus;</button>
+    <button id="zFit" aria-label="Show whole tree" title="Whole tree"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    <button id="zMe" aria-label="Center on Franklin" title="Center on Franklin"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
+  </div>
+
+  <details id="legend" class="legend">
+    <summary>Branches</summary>
+    <p class="muted small">Tap a branch to highlight it.</p>
+    <div id="legendItems"></div>
+  </details>
+</main>
+
+<aside id="card" class="card" hidden aria-live="polite" aria-label="Person details">
+  <div class="grip" aria-hidden="true"></div>
+  <button class="close" id="cardClose" aria-label="Close details">&times;</button>
+  <div id="cardBody"></div>
+</aside>
+
+<dialog id="relDialog" class="dialog">
+  <form method="dialog" class="dlg">
+    <h2>How are we related?</h2>
+    <label>From <select id="relA"></select></label>
+    <button type="button" id="relSwap" class="btn small" aria-label="Swap people">⇅ swap</button>
+    <label>To <select id="relB"></select></label>
+    <div id="relOut" class="relout" aria-live="polite"></div>
+    <div class="row"><button type="button" id="relShow" class="btn primary">Show on tree</button><button class="btn">Close</button></div>
+  </form>
+</dialog>
+
+<dialog id="helpDialog" class="dialog">
+  <form method="dialog" class="dlg">
+    <h2>Getting around</h2>
+    <ul class="help">
+      <li><b>Move:</b> drag, or use the arrow keys</li>
+      <li><b>Zoom:</b> pinch, scroll wheel, double-tap, or <kbd>+</kbd> / <kbd>−</kbd></li>
+      <li><b>Whole tree:</b> <kbd>0</kbd> &nbsp; <b>Back to Franklin:</b> <kbd>M</kbd></li>
+      <li><b>Search:</b> <kbd>/</kbd> &nbsp; <b>Close:</b> <kbd>Esc</kbd></li>
+      <li><b>Details:</b> tap a person. Their direct line lights up.</li>
+      <li><b>View as:</b> on a person's card, every label is recalculated from them. The address keeps <kbd>?root=</kbd>.</li>
+      <li><b>Labels:</b> hide or show relationship labels.</li>
+    </ul>
+    <div class="row"><button class="btn primary">Got it</button></div>
+  </form>
+</dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+
+<script src="data.js"></script>
+<script src="family.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
