@@ -67,7 +67,7 @@
   // Legend groups, one per grandparent line.
   const BRANCH_GROUPS = [
     { id: 'eccher', label: 'Eccher', keys: ['eccher', 'center'], swatch: 'eccher' },
-    { id: 'pauline', label: "Pauline's family", keys: ['pauline'], swatch: 'pauline' },
+    { id: 'pauline', label: 'McNeal', keys: ['pauline'], swatch: 'pauline' },
     { id: 'tucker', label: 'Tucker', keys: ['tucker'], swatch: 'tucker' },
     { id: 'osborne', label: 'Osborne', keys: ['osborne'], swatch: 'osborne' },
     { id: 'allred', label: 'Allred', keys: ['allred'], swatch: 'allred' },
