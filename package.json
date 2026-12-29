@@ -2,5 +2,5 @@
   "name": "eccher-family-tree",
   "private": true,
   "description": "Static family tree site. No build step: open index.html.",
-  "scripts": { "test": "node --test tests/" }
+  "scripts": { "test": "node --test tests/data.test.js tests/layout.test.js" }
 }

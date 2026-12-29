@@ -49,7 +49,7 @@ const PEOPLE = {
 
   // === GEN 2 - Grandparents ===
   william_eccher: { name: "William Eccher", initials: "WE", rel: "GRANDFATHER", branch: "eccher", gender: "M", sources: ["23andMe family tree"] },
-  pauline_eccher: { name: "Pauline Eccher", initials: "PE", rel: "GRANDMOTHER", branch: "pauline", gender: "F", notes: "Maiden name not recorded in 23andMe. Eccher is her married name.", sources: ["23andMe family tree"] },
+  pauline_eccher: { name: "Pauline McNeal", initials: "PM", rel: "GRANDMOTHER", branch: "pauline", gender: "F", notes: "Married name Eccher.", sources: ["23andMe family tree", "Obituary of Shirley Jean McNeal Wagner, Alva Review-Courier, Oct 8, 2021", "Obituary of Freddie McNeal, Post Independent, Feb 3, 2022"], links: [{ label: "Obituary of Shirley Jean McNeal Wagner, Alva Review-Courier, Oct 8, 2021", url: "https://www.okcemeteries.net/woods/freedom/wagnersjmmore.htm" }, { label: "Obituary of Freddie McNeal, Post Independent, Feb 3, 2022", url: "https://www.postindependent.com/news/obituaries/obituary-freddie-mcneal/" }] },
   unknown_4: { name: "Unknown", initials: "?", rel: "GREAT-AUNT/UNCLE", branch: "eccher", notes: "Not named in the 23andMe tree. Kept because they connect named relatives.", sources: ["23andMe family tree"] },
   michael_tucker: { name: "Michael Tucker", initials: "MT", rel: "GRANDFATHER", branch: "tucker", gender: "M", sources: ["23andMe family tree"] },
   loretta_sunter: { name: "Loretta Sunter", initials: "LS", rel: "GRANDMOTHER", branch: "sunter", gender: "F", notes: "Married name Tucker.", sources: ["23andMe family tree"] },

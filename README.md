@@ -16,7 +16,7 @@ Relationship labels are calculated from whoever is in focus. The home page start
 
 ## Branches
 
-Colors follow the grandparent lines: Eccher, Pauline's family (her maiden name isn't recorded yet), Tucker, Osborne, Allred, Sunter, and Sterlaker.
+Colors follow the grandparent lines: Eccher, McNeal, Tucker, Osborne, Allred, Sunter, and Sterlaker.
 
 ## Adding to a person
 
