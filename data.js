@@ -24,15 +24,30 @@ const PEOPLE = {
   sophia_crawford: { name: "Sophia Crawford", initials: "SC", rel: "1ST COUSIN", branch: "tucker", gender: "F", sources: ["23andMe family tree"] },
   nicholas_crawford: { name: "Nicholas Crawford", initials: "NC", rel: "1ST COUSIN", branch: "tucker", gender: "M", sources: ["23andMe family tree"] },
   genevieve_olivia: { name: "Genevieve Olivia", initials: "GO", rel: "1ST COUSIN'S WIFE", branch: "tucker", gender: "F", notes: "Married name Monahan.", sources: ["23andMe family tree"] },
+  rachael_eccher: { name: "Rachael Eccher", initials: "RE", rel: "1ST COUSIN", branch: "eccher", gender: "F", sources: ["Franklin Eccher"] },
+  madeline_eccher: { name: "Madeline Eccher", initials: "ME", rel: "1ST COUSIN", branch: "eccher", gender: "F", notes: "Married name Temple.", sources: ["Franklin Eccher"] },
+  reese_temple: { name: "Reese Temple", initials: "RT", rel: "1ST COUSIN'S HUSBAND", branch: "eccher", gender: "M", sources: ["Franklin Eccher"] },
+  robert_dubois_jr: { name: "Robert Dubois", initials: "RD", rel: "1ST COUSIN", branch: "eccher", gender: "M", notes: "Son of Robert and Elaine Dubois.", sources: ["Franklin Eccher"] },
+  jennifer_lundin: { name: "Jennifer Dubois", initials: "JD", rel: "1ST COUSIN", branch: "eccher", gender: "F", notes: "Married name Lundin. Daughter of Robert and Elaine Dubois.", sources: ["Franklin Eccher"] },
+  meghan_dubois: { name: "Meghan Dubois", initials: "MD", rel: "1ST COUSIN", branch: "eccher", gender: "F", notes: "Daughter of Robert and Elaine Dubois.", sources: ["Franklin Eccher"] },
+  tyler_olson: { name: "Tyler Alan Olson", initials: "TAO", rel: "1ST COUSIN", branch: "eccher", gender: "M", born: "November 25, 1985", died: "July 22, 2011", sources: ["Tyler Alan Olson obituary, Horan & McConaty Funeral Service"] },
+  chris_olson: { name: "Chris Olson", initials: "CO", rel: "1ST COUSIN", branch: "eccher", gender: "M", sources: ["Tyler Alan Olson obituary, Horan & McConaty Funeral Service"] },
   cortney_bills: { name: "Cortney Bills", initials: "CB", rel: "3RD COUSIN", branch: "osborne", gender: "F", notes: "DNA match on 23andMe.", sources: ["23andMe family tree"] },
   ashlee_hoyt: { name: "Ashlee Hoyt", initials: "AH", rel: "3RD COUSIN", branch: "osborne", gender: "F", notes: "DNA match on 23andMe.", sources: ["23andMe family tree"] },
   franklin: { name: "Franklin Eccher", initials: "FE", rel: "YOU", branch: "center", gender: "M", sources: ["23andMe family tree"] },
+  grace_greenwald: { name: "Grace Greenwald", initials: "GG", rel: "WIFE", branch: "center", gender: "F", sources: ["Franklin Eccher"] },
   one_love: { name: "One23me Love", initials: "OL", rel: "1ST COUSIN", branch: "eccher", gender: "M", notes: "DNA match on 23andMe.", sources: ["23andMe family tree"] },
 
   // === GEN 1 - Parents ===
   douglas_eccher: { name: "Douglas Eccher", initials: "DE", rel: "FATHER", branch: "eccher", gender: "M", sources: ["23andMe family tree"] },
   lori_tucker: { name: "Lori Tucker", initials: "LT", rel: "MOTHER", branch: "tucker", gender: "F", notes: "Married name Eccher.", sources: ["23andMe family tree"] },
   unknown_1: { name: "Unknown", initials: "?", rel: "AUNT/UNCLE", branch: "eccher", notes: "Not named in the 23andMe tree. Kept because they connect named relatives.", sources: ["23andMe family tree"] },
+  terri_eccher: { name: "Terri Eccher", initials: "TE", rel: "AUNT", branch: "eccher", gender: "F", notes: "Married name Olson.", sources: ["Franklin Eccher"] },
+  elaine_eccher: { name: "Elaine Eccher", initials: "EE", rel: "AUNT", branch: "eccher", gender: "F", notes: "Married name Dubois.", sources: ["Franklin Eccher"] },
+  michael_eccher: { name: "Michael Eccher", initials: "ME", rel: "UNCLE", branch: "eccher", gender: "M", sources: ["Franklin Eccher"] },
+  greg_olson: { name: "Greg Olson", initials: "GO", rel: "UNCLE BY MARRIAGE", branch: "eccher", gender: "M", sources: ["Franklin Eccher"] },
+  robert_dubois: { name: "Robert Dubois", initials: "RD", rel: "UNCLE BY MARRIAGE", branch: "eccher", gender: "M", sources: ["Franklin Eccher"] },
+  suzanne_eccher: { name: "Suzanne Eccher", initials: "SE", rel: "AUNT BY MARRIAGE", branch: "eccher", gender: "F", notes: "Married name; maiden name not recorded.", sources: ["Franklin Eccher"] },
   unknown_12: { name: "Unknown", initials: "?", rel: "2ND COUSIN ONCE REMOVED'S SPOUSE", branch: "osborne", notes: "Not named in the 23andMe tree. Kept because they connect named relatives.", sources: ["23andMe family tree"] },
   unknown_20: { name: "Unknown", initials: "?", rel: "RELATIVE BY MARRIAGE", branch: "eccher", notes: "Not named in the 23andMe tree. Kept because they connect named relatives.", sources: ["23andMe family tree"] },
   jodi_tucker: { name: "Jodi Tucker", initials: "JT", rel: "AUNT", branch: "tucker", gender: "F", notes: "Married name Young.", sources: ["23andMe family tree"] },
@@ -249,7 +264,7 @@ const PEOPLE = {
 
 // [parent A, parent B (or null), [children]]. A couple with no children listed is a partnership.
 const COUPLES = [
-  ['william_eccher', 'pauline_eccher', ['douglas_eccher', 'unknown_1']],
+  ['william_eccher', 'pauline_eccher', ['douglas_eccher', 'unknown_1', 'terri_eccher', 'elaine_eccher', 'michael_eccher']],
   ['david_ernest_mcneal', 'nola_parrish', ['pauline_eccher']],
   ['david_ernest_mcneel', 'mary_etta_adams', ['david_ernest_mcneal']],
   ['joseph_daniel_parrish', 'alta_may_swaim', ['nola_parrish']],
@@ -288,6 +303,7 @@ const COUPLES = [
   ['unknown_10', 'unknown_25', ['unknown_11']],
   ['anton_sterlaker', 'anna_gorcic', ['sophia_sterlaker', 'annie_sterlaker', 'albert_sterlaker', 'julie_sterlaker']],
   ['douglas_eccher', 'lori_tucker', ['josephine_eccher', 'franklin']],
+  ['franklin', 'grace_greenwald', []],
   ['frank_gorsek', 'helen_gorsek', ['anna_gorcic']],
   ['niels_beck', 'maria_simonsen', ['anne_margaret', 'simon_beck', 'erastus_beck', 'annie_beck']],
   ['william_primett', 'ann_osborne', ['william_osborne']],
@@ -328,6 +344,10 @@ const COUPLES = [
   ['john_prazen', 'mary_sunter', []],
   ['amasa_tucker', 'annetta_anderson', []],
   ['amasa_tucker', 'rebecca_winters', []],
+  ['greg_olson', 'terri_eccher', ['tyler_olson', 'chris_olson']],
+  ['robert_dubois', 'elaine_eccher', ['robert_dubois_jr', 'jennifer_lundin', 'meghan_dubois']],
+  ['michael_eccher', 'suzanne_eccher', ['rachael_eccher', 'madeline_eccher']],
+  ['reese_temple', 'madeline_eccher', []],
 ];
 
 // Newspaper clippings: { person_id, name, publication, date, text_excerpt, image_file, source_url }

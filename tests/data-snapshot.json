@@ -134,6 +134,92 @@
     "23andMe family tree"
    ]
   },
+  "rachael_eccher": {
+   "name": "Rachael Eccher",
+   "initials": "RE",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "F",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "madeline_eccher": {
+   "name": "Madeline Eccher",
+   "initials": "ME",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "F",
+   "notes": "Married name Temple.",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "reese_temple": {
+   "name": "Reese Temple",
+   "initials": "RT",
+   "rel": "1ST COUSIN'S HUSBAND",
+   "branch": "eccher",
+   "gender": "M",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "robert_dubois_jr": {
+   "name": "Robert Dubois",
+   "initials": "RD",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "M",
+   "notes": "Son of Robert and Elaine Dubois.",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "jennifer_lundin": {
+   "name": "Jennifer Dubois",
+   "initials": "JD",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "F",
+   "notes": "Married name Lundin. Daughter of Robert and Elaine Dubois.",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "meghan_dubois": {
+   "name": "Meghan Dubois",
+   "initials": "MD",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "F",
+   "notes": "Daughter of Robert and Elaine Dubois.",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "tyler_olson": {
+   "name": "Tyler Alan Olson",
+   "initials": "TAO",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "M",
+   "born": "November 25, 1985",
+   "died": "July 22, 2011",
+   "sources": [
+    "Tyler Alan Olson obituary, Horan & McConaty Funeral Service"
+   ]
+  },
+  "chris_olson": {
+   "name": "Chris Olson",
+   "initials": "CO",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "M",
+   "sources": [
+    "Tyler Alan Olson obituary, Horan & McConaty Funeral Service"
+   ]
+  },
   "cortney_bills": {
    "name": "Cortney Bills",
    "initials": "CB",
@@ -164,6 +250,16 @@
    "gender": "M",
    "sources": [
     "23andMe family tree"
+   ]
+  },
+  "grace_greenwald": {
+   "name": "Grace Greenwald",
+   "initials": "GG",
+   "rel": "WIFE",
+   "branch": "center",
+   "gender": "F",
+   "sources": [
+    "Franklin Eccher"
    ]
   },
   "one_love": {
@@ -206,6 +302,69 @@
    "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
    "sources": [
     "23andMe family tree"
+   ]
+  },
+  "terri_eccher": {
+   "name": "Terri Eccher",
+   "initials": "TE",
+   "rel": "AUNT",
+   "branch": "eccher",
+   "gender": "F",
+   "notes": "Married name Olson.",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "elaine_eccher": {
+   "name": "Elaine Eccher",
+   "initials": "EE",
+   "rel": "AUNT",
+   "branch": "eccher",
+   "gender": "F",
+   "notes": "Married name Dubois.",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "michael_eccher": {
+   "name": "Michael Eccher",
+   "initials": "ME",
+   "rel": "UNCLE",
+   "branch": "eccher",
+   "gender": "M",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "greg_olson": {
+   "name": "Greg Olson",
+   "initials": "GO",
+   "rel": "UNCLE BY MARRIAGE",
+   "branch": "eccher",
+   "gender": "M",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "robert_dubois": {
+   "name": "Robert Dubois",
+   "initials": "RD",
+   "rel": "UNCLE BY MARRIAGE",
+   "branch": "eccher",
+   "gender": "M",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "suzanne_eccher": {
+   "name": "Suzanne Eccher",
+   "initials": "SE",
+   "rel": "AUNT BY MARRIAGE",
+   "branch": "eccher",
+   "gender": "F",
+   "notes": "Married name; maiden name not recorded.",
+   "sources": [
+    "Franklin Eccher"
    ]
   },
   "unknown_12": {
@@ -3551,7 +3710,10 @@
    "pauline_eccher",
    [
     "douglas_eccher",
-    "unknown_1"
+    "unknown_1",
+    "terri_eccher",
+    "elaine_eccher",
+    "michael_eccher"
    ]
   ],
   [
@@ -3860,6 +4022,11 @@
    ]
   ],
   [
+   "franklin",
+   "grace_greenwald",
+   []
+  ],
+  [
    "frank_gorsek",
    "helen_gorsek",
    [
@@ -4147,6 +4314,36 @@
   [
    "amasa_tucker",
    "rebecca_winters",
+   []
+  ],
+  [
+   "greg_olson",
+   "terri_eccher",
+   [
+    "tyler_olson",
+    "chris_olson"
+   ]
+  ],
+  [
+   "robert_dubois",
+   "elaine_eccher",
+   [
+    "robert_dubois_jr",
+    "jennifer_lundin",
+    "meghan_dubois"
+   ]
+  ],
+  [
+   "michael_eccher",
+   "suzanne_eccher",
+   [
+    "rachael_eccher",
+    "madeline_eccher"
+   ]
+  ],
+  [
+   "reese_temple",
+   "madeline_eccher",
    []
   ]
  ]
