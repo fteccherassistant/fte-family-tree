@@ -134,6 +134,59 @@
     "23andMe family tree"
    ]
   },
+  "rachael_eccher": {
+   "name": "Rachael Eccher",
+   "initials": "RE",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "F",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "madeline_eccher": {
+   "name": "Madeline Eccher",
+   "initials": "ME",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "F",
+   "notes": "Married name Temple.",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "reese_temple": {
+   "name": "Reese Temple",
+   "initials": "RT",
+   "rel": "1ST COUSIN'S HUSBAND",
+   "branch": "eccher",
+   "gender": "M",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "robert_dubois_jr": {
+   "name": "Robert Dubois",
+   "initials": "RD",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "M",
+   "notes": "Son of Robert and Elaine Dubois.",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "tyler_olson": {
+   "name": "Tyler Olson",
+   "initials": "TO",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "M",
+   "died": "Date unknown",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
   "cortney_bills": {
    "name": "Cortney Bills",
    "initials": "CB",
@@ -4233,16 +4286,28 @@
   [
    "greg_olson",
    "terri_eccher",
-   []
+   [
+    "tyler_olson"
+   ]
   ],
   [
    "robert_dubois",
    "elaine_eccher",
-   []
+   [
+    "robert_dubois_jr"
+   ]
   ],
   [
    "michael_eccher",
    "suzanne_eccher",
+   [
+    "rachael_eccher",
+    "madeline_eccher"
+   ]
+  ],
+  [
+   "reese_temple",
+   "madeline_eccher",
    []
   ]
  ]

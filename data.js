@@ -24,6 +24,11 @@ const PEOPLE = {
   sophia_crawford: { name: "Sophia Crawford", initials: "SC", rel: "1ST COUSIN", branch: "tucker", gender: "F", sources: ["23andMe family tree"] },
   nicholas_crawford: { name: "Nicholas Crawford", initials: "NC", rel: "1ST COUSIN", branch: "tucker", gender: "M", sources: ["23andMe family tree"] },
   genevieve_olivia: { name: "Genevieve Olivia", initials: "GO", rel: "1ST COUSIN'S WIFE", branch: "tucker", gender: "F", notes: "Married name Monahan.", sources: ["23andMe family tree"] },
+  rachael_eccher: { name: "Rachael Eccher", initials: "RE", rel: "1ST COUSIN", branch: "eccher", gender: "F", sources: ["Franklin Eccher"] },
+  madeline_eccher: { name: "Madeline Eccher", initials: "ME", rel: "1ST COUSIN", branch: "eccher", gender: "F", notes: "Married name Temple.", sources: ["Franklin Eccher"] },
+  reese_temple: { name: "Reese Temple", initials: "RT", rel: "1ST COUSIN'S HUSBAND", branch: "eccher", gender: "M", sources: ["Franklin Eccher"] },
+  robert_dubois_jr: { name: "Robert Dubois", initials: "RD", rel: "1ST COUSIN", branch: "eccher", gender: "M", notes: "Son of Robert and Elaine Dubois.", sources: ["Franklin Eccher"] },
+  tyler_olson: { name: "Tyler Olson", initials: "TO", rel: "1ST COUSIN", branch: "eccher", gender: "M", died: "Date unknown", sources: ["Franklin Eccher"] },
   cortney_bills: { name: "Cortney Bills", initials: "CB", rel: "3RD COUSIN", branch: "osborne", gender: "F", notes: "DNA match on 23andMe.", sources: ["23andMe family tree"] },
   ashlee_hoyt: { name: "Ashlee Hoyt", initials: "AH", rel: "3RD COUSIN", branch: "osborne", gender: "F", notes: "DNA match on 23andMe.", sources: ["23andMe family tree"] },
   franklin: { name: "Franklin Eccher", initials: "FE", rel: "YOU", branch: "center", gender: "M", sources: ["23andMe family tree"] },
@@ -336,9 +341,10 @@ const COUPLES = [
   ['john_prazen', 'mary_sunter', []],
   ['amasa_tucker', 'annetta_anderson', []],
   ['amasa_tucker', 'rebecca_winters', []],
-  ['greg_olson', 'terri_eccher', []],
-  ['robert_dubois', 'elaine_eccher', []],
-  ['michael_eccher', 'suzanne_eccher', []],
+  ['greg_olson', 'terri_eccher', ['tyler_olson']],
+  ['robert_dubois', 'elaine_eccher', ['robert_dubois_jr']],
+  ['michael_eccher', 'suzanne_eccher', ['rachael_eccher', 'madeline_eccher']],
+  ['reese_temple', 'madeline_eccher', []],
 ];
 
 // Newspaper clippings: { person_id, name, publication, date, text_excerpt, image_file, source_url }
