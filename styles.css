@@ -67,6 +67,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .node .ini { fill: #fff; font: 700 15px ui-sans-serif, system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
 .node .nm { fill: var(--ink); font: 600 14px ui-sans-serif, system-ui, sans-serif; text-anchor: middle; pointer-events: none; }
 .node .rl { fill: var(--muted); font: 600 10.5px ui-sans-serif, system-ui, sans-serif; text-anchor: middle; letter-spacing: .6px; pointer-events: none; }
+.node .prob { fill: #9a3412; font: 800 10px ui-sans-serif, system-ui, sans-serif; text-anchor: middle; letter-spacing: .7px; pointer-events: none; }
+.node.probable .disc { stroke: #9a3412; stroke-dasharray: 5 3; }
+:root[data-theme="dark"] .node .prob { fill: #fdba74; }
+:root[data-theme="dark"] .node.probable .disc { stroke: #fdba74; }
 .node .hit { fill: transparent; }
 .node:hover .disc, .node:focus .disc { stroke: var(--accent); }
 .node:focus { outline: none; } .node:focus-visible .ring { stroke: var(--accent); stroke-width: 4; }
@@ -77,7 +81,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .edge.hl { stroke: var(--accent); stroke-width: 2.6; }
 .edge.path { stroke: var(--gold); stroke-width: 4; }
 .far .node.hl .disc { stroke: var(--accent); stroke-width: 14; }
-.far .node .nm, .far .node .rl { display: none; }
+.far .node .nm, .far .node .rl, .far .node .prob { display: none; }
 .far .node .ini { font-size: 20px; }
 
 /* Zoom + legend */
@@ -117,7 +121,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .card .links { margin: 0; padding-left: 18px; font-size: 14px; display: grid; gap: 4px; }
 .card .links a, .card .photo-credit a { color: var(--accent); overflow-wrap: anywhere; }
 .card .photo-credit { margin: 8px 0 0; }
-.card .note { background: color-mix(in srgb, var(--gold) 14%, transparent); border-radius: 10px; padding: 8px 10px; font-size: 14px; }
+.card .note { background: color-mix(in srgb, var(--gold) 14%, transparent); border-radius: 10px; padding: 8px 10px; font-size: 14px; white-space: pre-wrap; }
+.card .probable-banner { margin: 0 0 10px; padding: 8px 10px; border-radius: 10px; background: #fff1e8; color: #9a3412; font-weight: 700; font-size: 13px; }
+.card .doubts { margin-top: 10px; padding: 8px 10px; border-radius: 10px; background: #fff7ed; border: 1px solid #fdba74; }
+.card .doubts h3 { margin: 0 0 6px; color: #9a3412; }
+.card .doubts p { margin: 0; font-size: 14px; white-space: pre-wrap; }
+:root[data-theme="dark"] .card .probable-banner, :root[data-theme="dark"] .card .doubts { background: #3b2416; color: #fdba74; border-color: #9a3412; }
+:root[data-theme="dark"] .card .doubts h3 { color: #fdba74; }
 .paper-badge { pointer-events: none; }
 .badge-bg { fill: #f6efe2; stroke: #2b241c; stroke-width: 1; }
 .badge-ico { fill: none; stroke: #2b241c; stroke-width: 1.15; stroke-linecap: round; stroke-linejoin: round; }

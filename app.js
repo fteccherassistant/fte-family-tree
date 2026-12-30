@@ -26,10 +26,10 @@
   const displayName = id => (isYou(id) && FOCUS && FOCUS.youLabel[id]) ? FOCUS.youLabel[id] : FAM[id].name;
   const rootFirst = () => (FOCUS && FOCUS.youLabel[ME]) ? FOCUS.youLabel[ME] : FAM[ME].name.split(' ')[0];
   function genNames() {
-    const older = n => n === 1 ? "Parents' generation" : n === 2 ? "Grandparents' generation" : n === 3 ? "Great-grandparents' generation" : n === 4 ? "2nd great-grandparents' generation" : n === 5 ? "3rd great-grandparents' generation" : n + ' generations back';
+    const older = n => n === 1 ? "Parents' generation" : n === 2 ? "Grandparents' generation" : n === 3 ? "Great-grandparents' generation" : n >= 4 && n <= 9 ? (n - 2) + (n - 2 === 2 ? 'nd' : n - 2 === 3 ? 'rd' : 'th') + " great-grandparents' generation" : n + ' generations back';
     const younger = n => n === 1 ? "Children's generation" : n === 2 ? "Grandchildren's generation" : n === 3 ? "Great-grandchildren's generation" : n + ' generations down';
     const names = { 0: ME === 'franklin' && !FOCUS ? "Franklin's generation" : rootFirst() + "'s generation" };
-    for (let i = 1; i <= 8; i++) { names[i] = older(i); names[-i] = younger(i); }
+    for (let i = 1; i <= 9; i++) { names[i] = older(i); names[-i] = younger(i); }
     return names;
   }
   const GEN_NAMES = genNames();
@@ -145,8 +145,9 @@
     const p = FAM[id], { x, y } = pos[id];
     const story = hasStory(id);
     const photo = photoSrc(p);
-    const g = el('g', { class: 'node' + (isYou(id) ? ' me' : '') + (story ? ' has-story' : ''), transform: `translate(${x},${y})`, tabindex: 0, role: 'button', 'aria-label': `${displayName(id)}, ${titleCase(relOf(id))}${story ? ', has clippings' : ''}`, 'data-id': id }, nodesG);
-    el('rect', { class: 'hit', x: -75, y: -36, width: 150, height: 120 }, g);
+    const probable = !!p.probable;
+    const g = el('g', { class: 'node' + (isYou(id) ? ' me' : '') + (story ? ' has-story' : '') + (probable ? ' probable' : ''), transform: `translate(${x},${y})`, tabindex: 0, role: 'button', 'aria-label': `${displayName(id)}, ${titleCase(relOf(id))}${probable ? ', probable ancestor' : ''}${story ? ', has clippings' : ''}`, 'data-id': id }, nodesG);
+    el('rect', { class: 'hit', x: -75, y: -36, width: 150, height: probable ? 136 : 120 }, g);
     const r = nodeR(id);
     const halo = el('g', { class: 'node' + (story && photo ? ' story-photo' : ''), transform: `translate(${x},${y})` }, halos);
     el('circle', { class: 'ring', r: r + 5 }, halo);
@@ -168,6 +169,7 @@
     const lines = wrap(displayName(id), 18);
     lines.forEach((l, i) => { el('text', { class: 'nm', y: r + 22 + i * 17 }, g).textContent = l; });
     el('text', { class: 'rl rel-label', y: r + 22 + lines.length * 17 }, g).textContent = relOf(id);
+    if (probable) el('text', { class: 'prob', y: r + 36 + lines.length * 17 }, g).textContent = 'PROBABLE';
     nodeEl[id] = g;
   });
 
@@ -336,6 +338,7 @@
     const born = bornText(p);
     if (born) facts.push(['Born', born]); if (p.died) facts.push(['Died', p.died]);
     if (p.former) facts.push(['Né', p.former]);
+    if (p.probable) facts.push(['Link', 'Probable, not confirmed']);
     if (p.sources && p.sources.length) facts.push(['Sources', p.sources.join('; ')]);
     facts.push(['Branch', branchLabel(p.branch)]);
     facts.push(['Generation', GEN_NAMES[pos[id].gen] || pos[id].gen]);
@@ -346,7 +349,9 @@
       <div><h2>${esc(p.name)}</h2><span class="tag rel-label">${esc(isYou(id) ? 'YOU' : titleCase(label))}</span></div></div>
       ${photoCreditHtml(p)}
       ${storiesSection(id, p)}
+      ${p.probable ? `<p class="probable-banner">Probable ancestor. This link is not confirmed. Read the doubts below.</p>` : ''}
       ${p.notes ? `<div class="note">${esc(p.notes)}</div>` : ''}
+      ${p.doubts ? `<div class="doubts"><h3>Doubts about this link</h3><p>${esc(p.doubts)}</p></div>` : ''}
       <dl class="facts">${facts.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
       ${group('Parents', G.parents[id])}${group(G.spouses[id].length > 1 ? 'Partners' : 'Partner', G.spouses[id])}
       ${group('Siblings', G.siblings[id])}${group('Children', G.children[id])}
@@ -381,7 +386,7 @@
 
   // ---------- Search ----------
   const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const index = ids.map(id => ({ id, hay: norm(`${FAM[id].name} ${FAM[id].notes || ''} ${(FAM[id].sources || []).join(' ')} ${relOf(id)} ${FAM[id].branch}`), name: norm(FAM[id].name) }));
+  const index = ids.map(id => ({ id, hay: norm(`${FAM[id].name} ${FAM[id].notes || ''} ${FAM[id].doubts || ''} ${FAM[id].probable ? 'probable' : ''} ${(FAM[id].sources || []).join(' ')} ${relOf(id)} ${FAM[id].branch}`), name: norm(FAM[id].name) }));
   const input = $('#search'), results = $('#results');
   let hits = [], hi = 0;
   const showResults = () => {
@@ -426,7 +431,7 @@
   const list = $('#list');
   list.innerHTML = L.genKeys.map(g => {
     const people = ids.filter(i => pos[i].gen === g).sort((a, b) => pos[a].x - pos[b].x);
-    return `<section><h2>${esc(GEN_NAMES[g] || 'Generation ' + g)}<small>${people.length}</small></h2><div class="grid">${people.map(i => `<button data-go="${i}"><span class="d" style="background:${color(i)}">${esc(FAM[i].initials)}</span><span><div>${esc(displayName(i))}</div><div class="t2 rel-label">${esc(relOf(i))}</div></span></button>`).join('')}</div></section>`;
+    return `<section><h2>${esc(GEN_NAMES[g] || 'Generation ' + g)}<small>${people.length}</small></h2><div class="grid">${people.map(i => `<button data-go="${i}"><span class="d" style="background:${color(i)}">${esc(FAM[i].initials)}</span><span><div>${esc(displayName(i))}${FAM[i].probable ? ' · Probable' : ''}</div><div class="t2 rel-label">${esc(relOf(i))}</div></span></button>`).join('')}</div></section>`;
   }).reverse().join('');
   list.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { renderCard(b.dataset.go); current = b.dataset.go; card.hidden = false; document.body.classList.add('card-open'); } });
   function setView(v) {

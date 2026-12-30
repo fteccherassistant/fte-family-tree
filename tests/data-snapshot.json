@@ -156,17 +156,6 @@
     "23andMe family tree"
    ]
   },
-  "k_p": {
-   "name": "K P",
-   "initials": "KP",
-   "rel": "3RD COUSIN",
-   "branch": "pauline",
-   "gender": "F",
-   "notes": "DNA match on 23andMe.",
-   "sources": [
-    "23andMe family tree"
-   ]
-  },
   "franklin": {
    "name": "Franklin Eccher",
    "initials": "FE",
@@ -229,31 +218,11 @@
     "23andMe family tree"
    ]
   },
-  "unknown_18": {
-   "name": "Unknown",
-   "initials": "?",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "pauline",
-   "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
-   "sources": [
-    "23andMe family tree"
-   ]
-  },
   "unknown_20": {
    "name": "Unknown",
    "initials": "?",
    "rel": "RELATIVE BY MARRIAGE",
    "branch": "eccher",
-   "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
-   "sources": [
-    "23andMe family tree"
-   ]
-  },
-  "unknown_31": {
-   "name": "Unknown",
-   "initials": "?",
-   "rel": "2ND COUSIN ONCE REMOVED'S SPOUSE",
-   "branch": "pauline",
    "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
    "sources": [
     "23andMe family tree"
@@ -459,16 +428,6 @@
     "23andMe family tree"
    ]
   },
-  "unknown_17": {
-   "name": "Unknown",
-   "initials": "?",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "pauline",
-   "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
-   "sources": [
-    "23andMe family tree"
-   ]
-  },
   "unknown_21": {
    "name": "Unknown",
    "initials": "?",
@@ -504,16 +463,6 @@
    "initials": "?",
    "rel": "1ST COUSIN TWICE REMOVED'S SPOUSE",
    "branch": "osborne",
-   "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
-   "sources": [
-    "23andMe family tree"
-   ]
-  },
-  "unknown_30": {
-   "name": "Unknown",
-   "initials": "?",
-   "rel": "1ST COUSIN TWICE REMOVED'S SPOUSE",
-   "branch": "pauline",
    "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
    "sources": [
     "23andMe family tree"
@@ -572,6 +521,104 @@
    "notes": "DNA match on 23andMe.",
    "sources": [
     "23andMe family tree"
+   ]
+  },
+  "david_ernest_mcneal": {
+   "name": "David Ernest McNeal",
+   "initials": "DEM",
+   "rel": "GREAT-GRANDFATHER",
+   "branch": "pauline",
+   "gender": "M",
+   "born": "Jun 8, 1913, Johnson County, Missouri",
+   "died": "Mar 21, 1973, Grand Junction, Colorado",
+   "notes": "Find a Grave lists him as David Earnest McNeal. A Garfield County transcription of his 1973 obituary says he died at 6 a.m. on Mar 21, 1973, at St. Mary's Hospital in Grand Junction after a lengthy illness, and that funeral services were held Mar 24 at the Congregational church in New Castle, with burial at Highland Cemetery. The Highland Cemetery compilation places him in Lot 469 and, unlike the obituary, gives New Castle as the death place; the same cemetery entry labels Jun 8, 1913 with \"d\", which the obituary and the town burial list treat as his birth date. The obituary says he spent his childhood in eastern Colorado and Missouri, married Nola Parrish on Nov 12, 1934, in New Castle, served in the Navy during World War II, and had been a New Castle resident for 45 years. Survivors named there include his mother Mary E. McNeal, sons William, Ronald, and Fred, daughters Pauline Eccher, Shirley Wagner, and Linda Reser, and brothers John, Robert, William, and Carl. John Arthur McNeel's family history says the family moved from Missouri to Brush, Colorado, in 1922, to Wallace Creek in 1927, and to Peach Valley near New Castle in 1928, and that all of John's brothers changed the surname spelling to McNeal. Late obituaries of Shirley and Freddie name David and Nola (Parrish) McNeal of New Castle as parents. The earlier research page also said he worked 45 years as a mechanic and served in the Navy from 1943 to 1945; those specifics were not found in the public obituary transcription and are omitted here.",
+   "sources": [
+    "Obituary transcription of David E. McNeal, Garfield County collected obituaries",
+    "Daily Sentinel obituary for David E. McNeal, Newspapers.com",
+    "Highland Cemetery, New Castle, surnames K–M",
+    "New Castle Highland Cemetery burial list",
+    "Find a Grave: David Ernest McNeel",
+    "Garfield County first families: John Arthur McNeel",
+    "Obituary of Freddie McNeal, Post Independent, Feb 3, 2022",
+    "Obituary of Shirley Jean McNeal Wagner, Alva Review-Courier, Oct 8, 2021"
+   ],
+   "links": [
+    {
+     "label": "Obituary transcription of David E. McNeal, Garfield County collected obituaries",
+     "url": "http://files.usgwarchives.net/co/garfield/obits/newshm.txt"
+    },
+    {
+     "label": "Daily Sentinel obituary for David E. McNeal, Newspapers.com",
+     "url": "https://www.newspapers.com/article/the-daily-sentinel-obituary-for-david-e/210123193/"
+    },
+    {
+     "label": "Highland Cemetery, New Castle, surnames K–M",
+     "url": "https://cogenweb.org/garfield/cemeteries/Cemeteriesoriginal/Cemetery-HighlandNewcastleK-M.html"
+    },
+    {
+     "label": "New Castle Highland Cemetery burial list",
+     "url": "https://www.newcastlecolorado.org/media/5966"
+    },
+    {
+     "label": "Find a Grave: David Ernest McNeel",
+     "url": "https://www.findagrave.com/memorial/67988581/david_ernest-mcneel"
+    },
+    {
+     "label": "Garfield County first families: John Arthur McNeel",
+     "url": "https://cogenweb.org/garfield/firstfamilies/mcneeljohn.html"
+    },
+    {
+     "label": "Obituary of Freddie McNeal, Post Independent, Feb 3, 2022",
+     "url": "https://www.postindependent.com/news/obituaries/obituary-freddie-mcneal/"
+    },
+    {
+     "label": "Obituary of Shirley Jean McNeal Wagner, Alva Review-Courier, Oct 8, 2021",
+     "url": "https://www.okcemeteries.net/woods/freedom/wagnersjmmore.htm"
+    }
+   ]
+  },
+  "nola_parrish": {
+   "name": "Nola Pauline Parrish",
+   "initials": "NPP",
+   "rel": "GREAT-GRANDMOTHER",
+   "branch": "pauline",
+   "gender": "F",
+   "born": "Sep 4, 1916, New Castle, Colorado",
+   "died": "Oct 25, 1988",
+   "notes": "Married name McNeal. Find a Grave lists Nola P. Parrish (1916–1988) as a child of Joe Parrish, one of five children of Joe and Alta. A public Social Security listing for Nola Pauline McNeal, daughter of Alta M. Swaim and Joseph D. Parrish, gives birth on Sep 4, 1916, in New Castle, Colorado, and death on Oct 25, 1988, with last residence ZIP 81647. A second public listing for Nola McNeal gives the same birth and death dates and New Castle as the last residence. Shirley's 2021 obituary says Shirley was born in New Castle in 1937, the daughter of David and Nola (Parrish) McNeal. Freddie's 2022 obituary says he was born in Rifle in 1955 to David and Nola McNeal of New Castle. David's 1973 obituary names his wife as the former Nola Parrish, married Nov 12, 1934, in New Castle. The exact dates were previously only on an unsourced research page; they are included here because the two public listings agree.",
+   "sources": [
+    "Find a Grave: Joseph Daniel Parrish",
+    "SortedByName: Nola Pauline McNeal, daughter of Alta M. Swaim and Joseph D. Parrish",
+    "LocateAncestors: Nola McNeal, New Castle, Colorado",
+    "Obituary of Shirley Jean McNeal Wagner, Alva Review-Courier, Oct 8, 2021",
+    "Obituary of Freddie McNeal, Post Independent, Feb 3, 2022",
+    "Obituary transcription of David E. McNeal, Garfield County collected obituaries"
+   ],
+   "links": [
+    {
+     "label": "Find a Grave: Joseph Daniel Parrish",
+     "url": "https://www.findagrave.com/memorial/67988705/joseph_daniel-parrish"
+    },
+    {
+     "label": "SortedByName: Nola Pauline McNeal, daughter of Alta M. Swaim and Joseph D. Parrish",
+     "url": "https://sortedbyname.com/letter_s/swaim/index_3.html"
+    },
+    {
+     "label": "LocateAncestors: Nola McNeal, New Castle, Colorado",
+     "url": "https://www.locateancestors.com/mcneal-colorado/"
+    },
+    {
+     "label": "Obituary of Shirley Jean McNeal Wagner, Alva Review-Courier, Oct 8, 2021",
+     "url": "https://www.okcemeteries.net/woods/freedom/wagnersjmmore.htm"
+    },
+    {
+     "label": "Obituary of Freddie McNeal, Post Independent, Feb 3, 2022",
+     "url": "https://www.postindependent.com/news/obituaries/obituary-freddie-mcneal/"
+    },
+    {
+     "label": "Obituary transcription of David E. McNeal, Garfield County collected obituaries",
+     "url": "http://files.usgwarchives.net/co/garfield/obits/newshm.txt"
+    }
    ]
   },
   "unknown_2": {
@@ -667,36 +714,6 @@
     "23andMe family tree"
    ]
   },
-  "unknown_13": {
-   "name": "Unknown",
-   "initials": "?",
-   "rel": "GREAT-GRANDPARENT",
-   "branch": "pauline",
-   "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
-   "sources": [
-    "23andMe family tree"
-   ]
-  },
-  "unknown_16": {
-   "name": "Unknown",
-   "initials": "?",
-   "rel": "2ND GREAT-AUNT/UNCLE",
-   "branch": "pauline",
-   "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
-   "sources": [
-    "23andMe family tree"
-   ]
-  },
-  "unknown_19": {
-   "name": "Unknown",
-   "initials": "?",
-   "rel": "GREAT-GRANDPARENT",
-   "branch": "pauline",
-   "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
-   "sources": [
-    "23andMe family tree"
-   ]
-  },
   "unknown_22": {
    "name": "Unknown",
    "initials": "?",
@@ -725,16 +742,6 @@
    "initials": "?",
    "rel": "2ND GREAT-RELATIVE BY MARRIAGE",
    "branch": "osborne",
-   "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
-   "sources": [
-    "23andMe family tree"
-   ]
-  },
-  "unknown_29": {
-   "name": "Unknown",
-   "initials": "?",
-   "rel": "2ND GREAT-RELATIVE BY MARRIAGE",
-   "branch": "pauline",
    "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
    "sources": [
     "23andMe family tree"
@@ -1009,6 +1016,152 @@
     "23andMe family tree"
    ]
   },
+  "david_ernest_mcneel": {
+   "name": "David Ernest McNeel Sr.",
+   "initials": "DEM",
+   "rel": "2ND GREAT-GRANDFATHER",
+   "branch": "pauline",
+   "gender": "M",
+   "born": "Jun 16, 1883",
+   "died": "Apr 24, 1939",
+   "notes": "The Highland Cemetery compilation records him as Ernest David McNeal, born Jun 16, 1883, died Apr 24, 1939, marked grave, Lot 307. The New Castle town burial list also gives 1883–1939. Find a Grave gives Jun 16, 1885, Warrensburg, Missouri, death Apr 24, 1939, in Glenwood Springs, parents Paul McNeel and Permila Jane \"Minnie\" Yankee, and marriage to Mary Etta Adams in 1908. The cemetery year is used here because two local burial lists agree on 1883; 1885 is the alternative. John Arthur McNeel's family history calls him Ernest David McNeel, says the family lived in Williamsburg, Missouri, and says Ernest and the sons went by train to Brush, Colorado, in 1922 to prepare a farm, later living at Wallace Creek and Peach Valley near New Castle. A Find a Grave contributor wrote that his wife changed the children's surname to McNeal in the 1920s. The same family history names a fifth son, William (Bill), besides John, Robert, David, and Carl.",
+   "sources": [
+    "Highland Cemetery, New Castle, surnames K–M",
+    "New Castle Highland Cemetery burial list",
+    "Find a Grave: David Ernest McNeel",
+    "Garfield County first families: John Arthur McNeel"
+   ],
+   "links": [
+    {
+     "label": "Highland Cemetery, New Castle, surnames K–M",
+     "url": "https://cogenweb.org/garfield/cemeteries/Cemeteriesoriginal/Cemetery-HighlandNewcastleK-M.html"
+    },
+    {
+     "label": "New Castle Highland Cemetery burial list",
+     "url": "https://www.newcastlecolorado.org/media/5966"
+    },
+    {
+     "label": "Find a Grave: David Ernest McNeel",
+     "url": "https://www.findagrave.com/memorial/67988581/david_ernest-mcneel"
+    },
+    {
+     "label": "Garfield County first families: John Arthur McNeel",
+     "url": "https://cogenweb.org/garfield/firstfamilies/mcneeljohn.html"
+    }
+   ]
+  },
+  "mary_etta_adams": {
+   "name": "Mary Etta Adams",
+   "initials": "MEA",
+   "rel": "2ND GREAT-GRANDMOTHER",
+   "branch": "pauline",
+   "gender": "F",
+   "born": "1892",
+   "died": "1980",
+   "notes": "Married name McNeal. John Arthur McNeel's family history calls her Maryetta (Adams) McNeel, wife of Ernest David McNeel, and says that in 1922 she and her son John drove a wagon with the family's belongings to Brush, Colorado, while her husband and other sons went by train. Find a Grave gives 1892–1980 and an 1908 marriage to David Ernest McNeel. The New Castle town burial list records Mary McNeal, died 1980, Lot 307. Her parents and birthplace were not found. An unconfirmed Social Security death-index match is omitted.",
+   "sources": [
+    "Garfield County first families: John Arthur McNeel",
+    "Find a Grave: David Ernest McNeel",
+    "New Castle Highland Cemetery burial list"
+   ],
+   "links": [
+    {
+     "label": "Garfield County first families: John Arthur McNeel",
+     "url": "https://cogenweb.org/garfield/firstfamilies/mcneeljohn.html"
+    },
+    {
+     "label": "Find a Grave: David Ernest McNeel",
+     "url": "https://www.findagrave.com/memorial/67988581/david_ernest-mcneel"
+    },
+    {
+     "label": "New Castle Highland Cemetery burial list",
+     "url": "https://www.newcastlecolorado.org/media/5966"
+    }
+   ]
+  },
+  "joseph_daniel_parrish": {
+   "name": "Joseph Daniel Parrish",
+   "initials": "JDP",
+   "rel": "2ND GREAT-GRANDFATHER",
+   "branch": "pauline",
+   "gender": "M",
+   "born": "Jul 31, 1883, Oklahoma",
+   "died": "Apr 22, 1949, Garfield County, Colorado",
+   "notes": "Called Joe. The Burdge funeral record, book 6, p. 280, gives birth on Jul 31, 1883, in Oklahoma, and records the birthplace as \"Kowata, Okla.,\" apparently Nowata. Find a Grave gives the same birth date at Coodys Bluff. The funeral record says he died Apr 22, 1949, at 1:45 p.m. at Porters Hospital, was a New Castle resident of 36 years in Colorado, worked as a blacksmith, and was buried at Highland Cemetery after a funeral on Apr 25 at the Congregational Church. It names his father as Holland L. Parrish and his mother as Nancy J. Daniel. The 1922 history, the Coker Cemetery transcription of C. J. Parrish, wife of H. L., and Find a Grave instead name Cynthia J. or Cynthia Jane Daniel; Joe also had an older sister named Nancy Jane Parrish Raley, which may explain the funeral-record name, but that explanation is only a guess. The Nowata County marriage transcription records J. D. Parish, age 26, marrying Alta Swain, age 22, on May 22, 1910, at Coody's Bluff. Find a Grave says Nowata. The Highland Cemetery compilation places him in Lot 459 with Alta. A 2025 Post Independent article quotes his grandson Joe McNeal: the family came from Oklahoma in 1913, Joe Parrish was the last blacksmith in town, and he thought his grandfather sold a team of horses and cart for about $300 to buy blacksmithing equipment now displayed at the New Castle Museum. Find a Grave says that after Alta died in 1919, Joe married her divorced sister Bernice in 1920 in Glenwood Springs. Bernice is not added to the tree.",
+   "sources": [
+    "Burdge Funeral Home records, Glenwood Springs, N–P",
+    "Find a Grave: Joseph Daniel Parrish",
+    "Find a Grave: Nancy Jane Parrish Raley",
+    "Benedict (1922): biography of A. H. Parrish",
+    "Coker Cemetery, Nowata County",
+    "Nowata County, Oklahoma marriage transcription",
+    "Highland Cemetery, New Castle, surnames N–Z",
+    "Post Independent, New Castle couple keeps hometown history alive, Aug 20, 2025"
+   ],
+   "links": [
+    {
+     "label": "Burdge Funeral Home records, Glenwood Springs, N–P",
+     "url": "http://files.usgwarchives.net/co/garfield/vitals/funerals/burdnp.txt"
+    },
+    {
+     "label": "Find a Grave: Joseph Daniel Parrish",
+     "url": "https://www.findagrave.com/memorial/67988705/joseph_daniel-parrish"
+    },
+    {
+     "label": "Find a Grave: Nancy Jane Parrish Raley",
+     "url": "https://www.findagrave.com/memorial/81138201/nancy_jane-raley"
+    },
+    {
+     "label": "Benedict (1922): biography of A. H. Parrish",
+     "url": "https://accessgenealogy.com/oklahoma/biography-of-a-h-parrish.htm"
+    },
+    {
+     "label": "Coker Cemetery, Nowata County",
+     "url": "https://okcemeteries.net/nowata/coker/coker.htm"
+    },
+    {
+     "label": "Nowata County, Oklahoma marriage transcription",
+     "url": "http://files.usgwarchives.net/ok/nowata/vitals/nowmarrb.txt"
+    },
+    {
+     "label": "Highland Cemetery, New Castle, surnames N–Z",
+     "url": "https://cogenweb.org/garfield/cemeteries/Cemeteriesoriginal/Cemetery-HighlandNewcastleN-Z.html"
+    },
+    {
+     "label": "Post Independent, New Castle couple keeps hometown history alive, Aug 20, 2025",
+     "url": "https://www.postindependent.com/news/new-castle-couple-keeps-hometown-history-alive/"
+    }
+   ]
+  },
+  "alta_may_swaim": {
+   "name": "Alta May Swaim",
+   "initials": "AMS",
+   "rel": "2ND GREAT-GRANDMOTHER",
+   "branch": "pauline",
+   "gender": "F",
+   "born": "1887",
+   "died": "1919",
+   "notes": "Married name Parrish. The Nowata County marriage transcription lists Alta Swain, age 22, married to J. D. Parish on May 22, 1910, at Coody's Bluff. Find a Grave spells the surname Swaim and places the wedding in Nowata. The Highland Cemetery compilation gives 1887–1919 and a marked grave in Lot 459. Find a Grave lists her children with Joe as Thelma, Bertha, Fred, Nola, and Edna. Exact birth and death dates, and her parents, were not found.",
+   "sources": [
+    "Nowata County, Oklahoma marriage transcription",
+    "Find a Grave: Joseph Daniel Parrish",
+    "Highland Cemetery, New Castle, surnames N–Z"
+   ],
+   "links": [
+    {
+     "label": "Nowata County, Oklahoma marriage transcription",
+     "url": "http://files.usgwarchives.net/ok/nowata/vitals/nowmarrb.txt"
+    },
+    {
+     "label": "Find a Grave: Joseph Daniel Parrish",
+     "url": "https://www.findagrave.com/memorial/67988705/joseph_daniel-parrish"
+    },
+    {
+     "label": "Highland Cemetery, New Castle, surnames N–Z",
+     "url": "https://cogenweb.org/garfield/cemeteries/Cemeteriesoriginal/Cemetery-HighlandNewcastleN-Z.html"
+    }
+   ]
+  },
   "mary_petersen": {
    "name": "Mary Melinda Petersen",
    "initials": "MMP",
@@ -1076,26 +1229,6 @@
    "branch": "osborne",
    "gender": "M",
    "died": "Date unknown",
-   "sources": [
-    "23andMe family tree"
-   ]
-  },
-  "unknown_14": {
-   "name": "Unknown",
-   "initials": "?",
-   "rel": "2ND GREAT-GRANDPARENT",
-   "branch": "pauline",
-   "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
-   "sources": [
-    "23andMe family tree"
-   ]
-  },
-  "unknown_15": {
-   "name": "Unknown",
-   "initials": "?",
-   "rel": "2ND GREAT-GRANDPARENT",
-   "branch": "pauline",
-   "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
    "sources": [
     "23andMe family tree"
    ]
@@ -1255,6 +1388,157 @@
    "died": "Date unknown",
    "sources": [
     "23andMe family tree"
+   ]
+  },
+  "paul_mcneel": {
+   "name": "Paul McNeel",
+   "initials": "PM",
+   "rel": "3RD GREAT-GRANDFATHER",
+   "branch": "pauline",
+   "gender": "M",
+   "born": "May 27, 1840, Nicholas County, Virginia",
+   "died": "Feb 5, 1896, Lafayette County, Missouri",
+   "notes": "The 1881 History of Johnson County, Missouri, says Paul was born May 27, 1840, in Nicholas County, Virginia (now West Virginia), son of Isaac McNeel and an unnamed Virginia-born mother. It says he came to Johnson County in 1869, bought a 140-acre farm near Rockford on the Blackwater River, moved onto it in 1881, and built a new house; the post office was Odessa, Jackson Township. In 1881 he was a livestock dealer and feeder, and he had married Minnie Yankee, daughter of David Yankee, in 1878. Find a Grave and WikiTree give death on Feb 5, 1896, in Lafayette County, Missouri, and burial at McKendree Cemetery, Chapel Hill, Missouri. WikiTree and Find a Grave name his mother Elizabeth Erich; that identification is marked probable because the 1881 biography does not name her.",
+   "sources": [
+    "History of Johnson County, Missouri (1881): Paul McNeel",
+    "Find a Grave: Paul McNeel",
+    "WikiTree: Paul McNeel"
+   ],
+   "links": [
+    {
+     "label": "History of Johnson County, Missouri (1881): Paul McNeel",
+     "url": "http://files.usgwarchives.net/mo/johnson/bios/m2540007.txt"
+    },
+    {
+     "label": "Find a Grave: Paul McNeel",
+     "url": "https://www.findagrave.com/memorial/18195142/paul-mcneel"
+    },
+    {
+     "label": "WikiTree: Paul McNeel",
+     "url": "https://www.wikitree.com/wiki/McNeel-212"
+    }
+   ]
+  },
+  "permila_jane_yankee": {
+   "name": "Permila Jane Yankee",
+   "initials": "PJY",
+   "rel": "3RD GREAT-GRANDMOTHER",
+   "branch": "pauline",
+   "gender": "F",
+   "born": "Feb 15, 1856",
+   "died": "May 2, 1950",
+   "notes": "Called Minnie. Married name McNeel. The 1881 Johnson County history says Paul McNeel married Minnie Yankee, daughter of David Yankee, in 1878, and that she was a member of the Baptist church in 1881. Find a Grave for David Yankee gives Permila Jane's dates as Feb 15, 1856–May 2, 1950, and names her parents as David Yankee and Orlena Beeler. The mother link is marked probable because the 1881 biography names only her father.",
+   "sources": [
+    "History of Johnson County, Missouri (1881): Paul McNeel",
+    "Find a Grave: David Yankee"
+   ],
+   "links": [
+    {
+     "label": "History of Johnson County, Missouri (1881): Paul McNeel",
+     "url": "http://files.usgwarchives.net/mo/johnson/bios/m2540007.txt"
+    },
+    {
+     "label": "Find a Grave: David Yankee",
+     "url": "https://www.findagrave.com/memorial/13682444/david-yankee"
+    }
+   ]
+  },
+  "holland_lafayette_parrish": {
+   "name": "Holland Lafayette Parrish",
+   "initials": "HLP",
+   "rel": "3RD GREAT-GRANDFATHER",
+   "branch": "pauline",
+   "gender": "M",
+   "born": "1848",
+   "died": "Jul 23, 1925",
+   "notes": "The 1922 Benedict history says Holland was located in Indian Territory on Feb 2, 1869, acquired land one mile south of Coodys Bluff, still lived there in 1922 at age 73, and was the husband of Cynthia J. Daniel. Age 73 in 1922 fits a birth about 1848. The Nowata cemetery transcription lists Holland L. Parrish, 1848–Jul 23, 1925, married to Cynthia J. Daniels. A Lead Hill family account gives Jul 11, 1925, in Nowata, and Nancy Jane Parrish Raley's memorial gives Holland's birth as Jul 3, 1851, at Lead Hill, Arkansas. The cemetery dates are used here; 1851 and Jul 11, 1925, are the alternatives. The 1949 funeral record names Holland L. Parrish as Joe Parrish's father. The Lead Hill account says he was the eldest son of Thomas M. Parrish Sr. and Nancy Buckley, and that he married on Dec 28, 1869, in John Coker's cabin near Coody's Bluff, Cherokee Nation, with Dempsy Fields Coker performing the ceremony. That parent link is marked probable: no contemporaneous record has been found connecting the Lead Hill Holland to the Coodys Bluff Holland. An unconfirmed Dawes index entry is omitted.",
+   "sources": [
+    "Benedict (1922): biography of A. H. Parrish",
+    "Benedict (1922): biography of W. T. Parrish",
+    "Nowata memorial cemetery transcription, P surnames",
+    "Sugarloaf Celebration: the Parrish family of Lead Hill",
+    "Find a Grave: Nancy Jane Parrish Raley",
+    "Burdge Funeral Home records, Glenwood Springs, N–P"
+   ],
+   "links": [
+    {
+     "label": "Benedict (1922): biography of A. H. Parrish",
+     "url": "https://accessgenealogy.com/oklahoma/biography-of-a-h-parrish.htm"
+    },
+    {
+     "label": "Benedict (1922): biography of W. T. Parrish",
+     "url": "https://accessgenealogy.com/oklahoma/biography-of-w-t-parrish.htm"
+    },
+    {
+     "label": "Nowata memorial cemetery transcription, P surnames",
+     "url": "https://www.okcemeteries.net/nowata/nowata/p/pnowatamem.htm"
+    },
+    {
+     "label": "Sugarloaf Celebration: the Parrish family of Lead Hill",
+     "url": "http://sugarloafcelebration.weebly.com/the-parrish-family.html"
+    },
+    {
+     "label": "Find a Grave: Nancy Jane Parrish Raley",
+     "url": "https://www.findagrave.com/memorial/81138201/nancy_jane-raley"
+    },
+    {
+     "label": "Burdge Funeral Home records, Glenwood Springs, N–P",
+     "url": "http://files.usgwarchives.net/co/garfield/vitals/funerals/burdnp.txt"
+    }
+   ]
+  },
+  "cynthia_j_daniel": {
+   "name": "Cynthia J. Daniel",
+   "initials": "CJD",
+   "rel": "3RD GREAT-GRANDMOTHER",
+   "branch": "pauline",
+   "gender": "F",
+   "born": "Aug 23, 1849",
+   "died": "Mar 20, 1893",
+   "notes": "Married name Parrish. The 1922 Benedict history says Cynthia J. Daniel was born in Boone County, Arkansas, describes her as being of Cherokee descent, says she died Mar 20, 1893, and names her father as William C. Daniel. The Cherokee-descent description is the 1922 history's wording, not an independently confirmed enrollment. The Coker Cemetery transcription lists C. J. Parrish, Aug 23, 1849–Mar 20, 1893, wife of H. L. Find a Grave calls her Cynthia Jane Daniel; the Lead Hill family account calls her Cynthia Ann Daniel(s). Nancy Raley's memorial gives a birth in 1853 at Coodys Bluff. The 1922 history and the Coker dates are preferred here. Joe's 1949 funeral record names his mother as Nancy J. Daniel, which conflicts with these sources.",
+   "sources": [
+    "Benedict (1922): biography of A. H. Parrish",
+    "Benedict (1922): biography of W. T. Parrish",
+    "Coker Cemetery, Nowata County",
+    "Coker Cemetery, Genealogy Trails",
+    "Find a Grave: Joseph Daniel Parrish",
+    "Sugarloaf Celebration: the Parrish family of Lead Hill",
+    "Find a Grave: Nancy Jane Parrish Raley",
+    "Burdge Funeral Home records, Glenwood Springs, N–P"
+   ],
+   "links": [
+    {
+     "label": "Benedict (1922): biography of A. H. Parrish",
+     "url": "https://accessgenealogy.com/oklahoma/biography-of-a-h-parrish.htm"
+    },
+    {
+     "label": "Benedict (1922): biography of W. T. Parrish",
+     "url": "https://accessgenealogy.com/oklahoma/biography-of-w-t-parrish.htm"
+    },
+    {
+     "label": "Coker Cemetery, Nowata County",
+     "url": "https://okcemeteries.net/nowata/coker/coker.htm"
+    },
+    {
+     "label": "Coker Cemetery, Genealogy Trails",
+     "url": "https://genealogytrails.com/oka/nowata/cokercem.html"
+    },
+    {
+     "label": "Find a Grave: Joseph Daniel Parrish",
+     "url": "https://www.findagrave.com/memorial/67988705/joseph_daniel-parrish"
+    },
+    {
+     "label": "Sugarloaf Celebration: the Parrish family of Lead Hill",
+     "url": "http://sugarloafcelebration.weebly.com/the-parrish-family.html"
+    },
+    {
+     "label": "Find a Grave: Nancy Jane Parrish Raley",
+     "url": "https://www.findagrave.com/memorial/81138201/nancy_jane-raley"
+    },
+    {
+     "label": "Burdge Funeral Home records, Glenwood Springs, N–P",
+     "url": "http://files.usgwarchives.net/co/garfield/vitals/funerals/burdnp.txt"
+    }
    ]
   },
   "anne_margaret": {
@@ -1550,6 +1834,231 @@
     "23andMe family tree"
    ]
   },
+  "isaac_mcneel": {
+   "name": "Isaac McNeel",
+   "initials": "IM",
+   "rel": "4TH GREAT-GRANDFATHER",
+   "branch": "pauline",
+   "gender": "M",
+   "born": "1814, Virginia",
+   "died": "May 1, 1895, Lafayette County, Missouri",
+   "notes": "Paul McNeel's father. The 1881 Johnson County history says Isaac was Virginia-born in 1814, moved to Missouri in 1852, and that the family settled first in Daviess County, moved to Lafayette County after the Civil War, and to Johnson County in 1868. The same biography names Isaac McNeel as Paul's father. WikiTree and Find a Grave give Sep 22, 1814, Pocahontas County, Virginia, death May 1, 1895, in Lafayette County, Missouri, burial at McKendree Cemetery, and marriage to Elizabeth (Eliza) Erich on Aug 11, 1836, in Virginia. The Pocahontas County history says an Isaac, son of Isaac McNeel and Rachel McKeever, served as sheriff and went west, but it does not name that Isaac's wife or children. Identifying Paul's father with that Pocahontas Isaac, and therefore with Isaac Sr. and Rachel, is treated as probable rather than proved. Only the year and Virginia are used for birth here, because the 1881 biography supports those and the compiled day and county are tied to the Pocahontas identification.",
+   "sources": [
+    "History of Johnson County, Missouri (1881): Paul McNeel",
+    "WikiTree: Isaac McNeel Jr.",
+    "Find a Grave: Isaac McNeel Jr.",
+    "History of Pocahontas County: John McNeel"
+   ],
+   "links": [
+    {
+     "label": "History of Johnson County, Missouri (1881): Paul McNeel",
+     "url": "http://files.usgwarchives.net/mo/johnson/bios/m2540007.txt"
+    },
+    {
+     "label": "WikiTree: Isaac McNeel Jr.",
+     "url": "https://www.wikitree.com/wiki/McNeel-208"
+    },
+    {
+     "label": "Find a Grave: Isaac McNeel Jr.",
+     "url": "https://www.findagrave.com/memorial/18195134/isaac-mcneel"
+    },
+    {
+     "label": "History of Pocahontas County: John McNeel",
+     "url": "https://archive.org/download/TollBridge/John%20McNeel_text.pdf"
+    }
+   ]
+  },
+  "david_yankee": {
+   "name": "David Yankee",
+   "initials": "DY",
+   "rel": "4TH GREAT-GRANDFATHER",
+   "branch": "pauline",
+   "gender": "M",
+   "born": "Jan 28, 1829, Kentucky",
+   "died": "Mar 27, 1873, Lone Jack, Jackson County, Missouri",
+   "notes": "The 1881 Johnson County history names David Yankee as the father of Minnie Yankee, who married Paul McNeel. Find a Grave gives Jan 28, 1829, Kentucky, death Mar 27, 1873, at Lone Jack, Jackson County, Missouri, occupation blacksmith, and burial at Yankee Cemetery, Lone Jack. WikiTree gives the birthplace as Pottsville, Washington County, Kentucky; Find a Grave says Pottsville, Graves County, Kentucky. The county is left off here because the two compiled sources disagree. Find a Grave and WikiTree name his wife as Orlena Beeler; that marriage is marked probable on Orlena's entry because the 1881 biography does not name Minnie's mother. Compiled sources also disagree on the April 1853 marriage day, Apr 25 versus Apr 29.",
+   "sources": [
+    "History of Johnson County, Missouri (1881): Paul McNeel",
+    "Find a Grave: David Yankee",
+    "WikiTree: David Yankee"
+   ],
+   "links": [
+    {
+     "label": "History of Johnson County, Missouri (1881): Paul McNeel",
+     "url": "http://files.usgwarchives.net/mo/johnson/bios/m2540007.txt"
+    },
+    {
+     "label": "Find a Grave: David Yankee",
+     "url": "https://www.findagrave.com/memorial/13682444/david-yankee"
+    },
+    {
+     "label": "WikiTree: David Yankee",
+     "url": "https://www.wikitree.com/wiki/Yankee-74"
+    }
+   ]
+  },
+  "william_c_daniel": {
+   "name": "William C. Daniel",
+   "initials": "WCD",
+   "rel": "4TH GREAT-GRANDFATHER",
+   "branch": "pauline",
+   "gender": "M",
+   "born": "Nov 4, 1822, near Memphis, Tennessee",
+   "died": "Date unknown",
+   "notes": "The 1922 Benedict history says William C. Daniel was born Nov 4, 1822, near Memphis, Tennessee, and was the father of Cynthia J. (Daniel) Parrish. His wife is unknown, so he is shown as Cynthia's only known parent. Coker Cemetery transcriptions list Daniel burials with slightly different names and dates, including WMS Daniel, Nov 1, 1822–May 28, 1888, and W. M. C. Daniel, 1822–1883. Those graves are not treated as identified with him.",
+   "sources": [
+    "Benedict (1922): biography of A. H. Parrish",
+    "Coker Cemetery, Nowata County",
+    "Coker Cemetery, Genealogy Trails"
+   ],
+   "links": [
+    {
+     "label": "Benedict (1922): biography of A. H. Parrish",
+     "url": "https://accessgenealogy.com/oklahoma/biography-of-a-h-parrish.htm"
+    },
+    {
+     "label": "Coker Cemetery, Nowata County",
+     "url": "https://okcemeteries.net/nowata/coker/coker.htm"
+    },
+    {
+     "label": "Coker Cemetery, Genealogy Trails",
+     "url": "https://genealogytrails.com/oka/nowata/cokercem.html"
+    }
+   ]
+  },
+  "elizabeth_erich": {
+   "name": "Elizabeth Erich",
+   "initials": "EE",
+   "rel": "4TH GREAT-GRANDMOTHER",
+   "branch": "pauline",
+   "gender": "F",
+   "born": "Nov 29, 1814",
+   "died": "1878, Johnson County, Missouri",
+   "probable": true,
+   "notes": "Married name McNeel. Also called Eliza. WikiTree and Find a Grave give Nov 29, 1814–Jan 5, 1879, and say she married Isaac McNeel in Virginia on Aug 11, 1836. Her parents are unknown.",
+   "doubts": "Probable, not confirmed. Supporting evidence: WikiTree and Find a Grave name Elizabeth (Eliza) Erich as the wife of Isaac McNeel and the mother of Paul McNeel, with a Virginia marriage on Aug 11, 1836. What is missing: the 1881 History of Johnson County, a biography published in Paul's lifetime, says Paul was the son of Isaac McNeel and a Virginia-born mother, and that the mother died in Johnson County in 1878, but it does not name her. Conflicts: the 1881 biography gives the death year as 1878; WikiTree and Find a Grave give Jan 5, 1879. WikiTree's ancestor list places 1879 next to Pocahontas, which may be a birthplace label rather than a death place. What would settle it: a marriage record naming Elizabeth Erich, a death record or obituary naming Paul's mother, or a census household that names Isaac's wife as Elizabeth or Eliza.",
+   "sources": [
+    "History of Johnson County, Missouri (1881): Paul McNeel",
+    "WikiTree: Paul McNeel",
+    "Find a Grave: Isaac McNeel Jr.",
+    "Find a Grave: Paul McNeel"
+   ],
+   "links": [
+    {
+     "label": "History of Johnson County, Missouri (1881): Paul McNeel",
+     "url": "http://files.usgwarchives.net/mo/johnson/bios/m2540007.txt"
+    },
+    {
+     "label": "WikiTree: Paul McNeel",
+     "url": "https://www.wikitree.com/wiki/McNeel-212"
+    },
+    {
+     "label": "Find a Grave: Isaac McNeel Jr.",
+     "url": "https://www.findagrave.com/memorial/18195134/isaac-mcneel"
+    },
+    {
+     "label": "Find a Grave: Paul McNeel",
+     "url": "https://www.findagrave.com/memorial/18195142/paul-mcneel"
+    }
+   ]
+  },
+  "orlena_beeler": {
+   "name": "Orlena Beeler",
+   "initials": "OB",
+   "rel": "4TH GREAT-GRANDMOTHER",
+   "branch": "pauline",
+   "gender": "F",
+   "born": "May 14, 1831, Claiborne County, Tennessee",
+   "died": "May 10, 1929, Jackson County, Missouri",
+   "probable": true,
+   "notes": "Married name Yankee. WikiTree gives May 14, 1831, Claiborne County, Tennessee, and May 10, 1929, Jackson County, Missouri, and says she married David Yankee in Jackson County in April 1853.",
+   "doubts": "Probable, not confirmed. Supporting evidence: WikiTree and Find a Grave name Orlena Beeler as David Yankee's wife and as the mother of Permila Jane \"Minnie\" Yankee. What is missing: the 1881 Johnson County biography names David Yankee as Minnie's father and does not name Minnie's mother. The identification therefore rests on user-contributed compiled trees, not on a contemporaneous record reviewed for this tree. Conflicts: WikiTree gives the marriage as Apr 25, 1853; Find a Grave gives Apr 29, 1853. What would settle it: a Jackson County marriage record naming Orlena Beeler, a census listing Minnie in David and Orlena's household, or Minnie's death record naming her mother.",
+   "sources": [
+    "History of Johnson County, Missouri (1881): Paul McNeel",
+    "WikiTree: Orlena Beeler Yankee",
+    "WikiTree: David Yankee",
+    "Find a Grave: David Yankee"
+   ],
+   "links": [
+    {
+     "label": "History of Johnson County, Missouri (1881): Paul McNeel",
+     "url": "http://files.usgwarchives.net/mo/johnson/bios/m2540007.txt"
+    },
+    {
+     "label": "WikiTree: Orlena Beeler Yankee",
+     "url": "https://www.wikitree.com/wiki/Beeler-1015"
+    },
+    {
+     "label": "WikiTree: David Yankee",
+     "url": "https://www.wikitree.com/wiki/Yankee-74"
+    },
+    {
+     "label": "Find a Grave: David Yankee",
+     "url": "https://www.findagrave.com/memorial/13682444/david-yankee"
+    }
+   ]
+  },
+  "thomas_m_parrish": {
+   "name": "Thomas M. Parrish Sr.",
+   "initials": "TMP",
+   "rel": "4TH GREAT-GRANDFATHER",
+   "branch": "pauline",
+   "gender": "M",
+   "born": "Apr 23, 1827",
+   "died": "Jul 1863",
+   "probable": true,
+   "notes": "A Lead Hill family account says Thomas M. Parrish Sr. and Nancy Buckley Parrish came from Tennessee to the Sugarloaf area of Lead Hill, Boone County, Arkansas, and farmed on Horseshoe Bend Road. The same account says Thomas enlisted at Bellefonte in the Confederate forces from Arkansas and was surrendered at Vicksburg on Jul 4, 1863, and that he died on the way home; it does not cite original records. An Arkansas Gravestones contributor note for Thomas M. Parrish Sr. at Raley Cemetery gives Apr 23, 1827–July 1863, private in Company D, 27th Arkansas Infantry. The note does not say whether those details come from an inscription or from contributed information.",
+   "doubts": "Probable, not confirmed. Supporting evidence: the Lead Hill family account names Thomas M. Parrish Sr. and Nancy Buckley as the parents of Holland Lafayette Parrish, born 1848. Holland of Coodys Bluff is independently documented as Joe Parrish's father. What is missing: no contemporaneous record has been found connecting the Lead Hill Holland to the Holland Parrish of Coodys Bluff. The match rests on the shared name, an approximate birth year, and the children's connection to Arkansas. The Lead Hill account and the gravesite note are compiled or contributed, not original service or census records reviewed here. What would settle it: an 1850 or 1860 census, a marriage record, or another contemporaneous record that names Holland of Lead Hill as Thomas and Nancy's son and then places that same Holland at Coodys Bluff.",
+   "sources": [
+    "Sugarloaf Celebration: the Parrish family of Lead Hill",
+    "Arkansas Gravestones: Thomas M. Parrish Sr.",
+    "Benedict (1922): biography of A. H. Parrish",
+    "Burdge Funeral Home records, Glenwood Springs, N–P"
+   ],
+   "links": [
+    {
+     "label": "Sugarloaf Celebration: the Parrish family of Lead Hill",
+     "url": "http://sugarloafcelebration.weebly.com/the-parrish-family.html"
+    },
+    {
+     "label": "Arkansas Gravestones: Thomas M. Parrish Sr.",
+     "url": "https://arkansasgravestones.org/view.php?id=388259"
+    },
+    {
+     "label": "Benedict (1922): biography of A. H. Parrish",
+     "url": "https://accessgenealogy.com/oklahoma/biography-of-a-h-parrish.htm"
+    },
+    {
+     "label": "Burdge Funeral Home records, Glenwood Springs, N–P",
+     "url": "http://files.usgwarchives.net/co/garfield/vitals/funerals/burdnp.txt"
+    }
+   ]
+  },
+  "nancy_buckley": {
+   "name": "Nancy Buckley",
+   "initials": "NB",
+   "rel": "4TH GREAT-GRANDMOTHER",
+   "branch": "pauline",
+   "gender": "F",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "Married name Parrish. The Lead Hill family account names Nancy Buckley Parrish, with Thomas M. Parrish Sr., as coming from Tennessee to the Sugarloaf area of Lead Hill and farming on Horseshoe Bend Road. An Arkansas Gravestones note calls her Nancy Wyatt (Buckley). No birth or death date is given in the sources used here.",
+   "doubts": "Probable, not confirmed. Supporting evidence: the Lead Hill account names Nancy Buckley as Holland Lafayette Parrish's mother, and a gravesite note calls Thomas's first wife Nancy Wyatt (Buckley). What is missing: no contemporaneous record has been found connecting the Lead Hill Holland, son of Thomas and Nancy, to the Holland Parrish of Coodys Bluff who was Joe Parrish's father. The parent link therefore depends on that unconfirmed identity. What would settle it: a census or other contemporaneous record naming Nancy as Holland's mother, together with a record showing that the Lead Hill Holland is the Coodys Bluff Holland.",
+   "sources": [
+    "Sugarloaf Celebration: the Parrish family of Lead Hill",
+    "Arkansas Gravestones: Thomas M. Parrish Sr."
+   ],
+   "links": [
+    {
+     "label": "Sugarloaf Celebration: the Parrish family of Lead Hill",
+     "url": "http://sugarloafcelebration.weebly.com/the-parrish-family.html"
+    },
+    {
+     "label": "Arkansas Gravestones: Thomas M. Parrish Sr.",
+     "url": "https://arkansasgravestones.org/view.php?id=388259"
+    }
+   ]
+  },
   "ann_osborne": {
    "name": "Ann Osborne",
    "initials": "AO",
@@ -1702,6 +2211,78 @@
    "died": "Date unknown",
    "sources": [
     "23andMe family tree"
+   ]
+  },
+  "isaac_mcneel_sr": {
+   "name": "Isaac McNeel Sr.",
+   "initials": "IM",
+   "rel": "5TH GREAT-GRANDFATHER",
+   "branch": "pauline",
+   "gender": "M",
+   "born": "Oct 23, 1775, Virginia",
+   "died": "Dec 31, 1832, Hillsboro, Pocahontas County",
+   "probable": true,
+   "notes": "The Pocahontas County history says Isaac McNeel was a son of the pioneer John McNeel, settled on land in the Pocahontas County area, and that his first wife was Rachel McKeever. WikiTree and Find a Grave give Oct 23, 1775, Virginia, death Dec 31, 1832, at Hillsboro, and marriage to Rachael McKeever on Jun 10, 1802, in Bath County, Virginia. WikiTree cites an 1822 tax list, the 1830 census, and marriage compilations; those underlying records were not opened for this tree. WikiTree's profile gives Greenbrier County as the birthplace, while a user-supplied source on the same profile says Augusta County.",
+   "doubts": "Probable, not confirmed. Supporting evidence: the Pocahontas County history says Isaac, son of Isaac McNeel and Rachel McKeever, served as sheriff a number of years and went west. Paul's father Isaac was Virginia-born in 1814 and moved to Missouri in 1852, which is compatible with that westward move. What is missing: the Pocahontas history does not name the younger Isaac's wife or children, so identifying him with Paul McNeel's father rests on the shared name, the 1814 birth, and the move west. No census, will, or deed reviewed for this tree ties the Missouri Isaac to Isaac Sr. and Rachel. What would settle it: a Pocahontas or Missouri record that names Paul's father Isaac as the son of Isaac and Rachel, or a household listing that places the younger Isaac with those parents.",
+   "sources": [
+    "History of Pocahontas County: John McNeel",
+    "WikiTree: Isaac McNeel (1775–1832)",
+    "Find a Grave: Isaac McNeel (1775–1832)",
+    "History of Johnson County, Missouri (1881): Paul McNeel"
+   ],
+   "links": [
+    {
+     "label": "History of Pocahontas County: John McNeel",
+     "url": "https://archive.org/download/TollBridge/John%20McNeel_text.pdf"
+    },
+    {
+     "label": "WikiTree: Isaac McNeel (1775–1832)",
+     "url": "https://www.wikitree.com/wiki/McNeel-31"
+    },
+    {
+     "label": "Find a Grave: Isaac McNeel (1775–1832)",
+     "url": "https://www.findagrave.com/memorial/27527970/isaac-mcneel"
+    },
+    {
+     "label": "History of Johnson County, Missouri (1881): Paul McNeel",
+     "url": "http://files.usgwarchives.net/mo/johnson/bios/m2540007.txt"
+    }
+   ]
+  },
+  "rachel_mckeever": {
+   "name": "Rachel McKeever",
+   "initials": "RM",
+   "rel": "5TH GREAT-GRANDMOTHER",
+   "branch": "pauline",
+   "gender": "F",
+   "born": "Dec 8, 1776",
+   "died": "Oct 11, 1818",
+   "probable": true,
+   "notes": "Married name McNeel. The Pocahontas County history names Rachel McKeever as the first wife of Isaac McNeel and the mother of his son Isaac. WikiTree gives Dec 8, 1776–Oct 11, 1818. Find a Grave says she was born in Ireland; WikiTree's ancestor listing says Frederick, Virginia.",
+   "doubts": "Probable, not confirmed. Supporting evidence: the Pocahontas County history names Rachel McKeever as the mother of the Isaac who went west, and compiled trees repeat that she was the mother of Isaac McNeel Jr. What is missing: the same history does not name that younger Isaac's wife or children, so Rachel is Franklin's ancestor only if the Missouri Isaac is that Pocahontas son. Conflicts: birthplace Ireland versus Frederick, Virginia. What would settle it: the same record that would confirm the younger Isaac as son of Isaac Sr. and Rachel, such as a will, deed, or census that names both generations.",
+   "sources": [
+    "History of Pocahontas County: John McNeel",
+    "WikiTree: Paul McNeel",
+    "WikiTree: Isaac McNeel (1775–1832)",
+    "Find a Grave: Isaac McNeel Jr."
+   ],
+   "links": [
+    {
+     "label": "History of Pocahontas County: John McNeel",
+     "url": "https://archive.org/download/TollBridge/John%20McNeel_text.pdf"
+    },
+    {
+     "label": "WikiTree: Paul McNeel",
+     "url": "https://www.wikitree.com/wiki/McNeel-212"
+    },
+    {
+     "label": "WikiTree: Isaac McNeel (1775–1832)",
+     "url": "https://www.wikitree.com/wiki/McNeel-31"
+    },
+    {
+     "label": "Find a Grave: Isaac McNeel Jr.",
+     "url": "https://www.findagrave.com/memorial/18195134/isaac-mcneel"
+    }
    ]
   },
   "elizabeth_tearle": {
@@ -1909,6 +2490,78 @@
     "23andMe family tree"
    ]
   },
+  "john_mcneel": {
+   "name": "John McNeel",
+   "initials": "JM",
+   "rel": "6TH GREAT-GRANDFATHER",
+   "branch": "pauline",
+   "gender": "M",
+   "born": "1745, Frederick County, Virginia",
+   "died": "1825",
+   "probable": true,
+   "notes": "The Pocahontas County history says John was born in Frederick County, Virginia, spent much of his early life near Cumberland, Maryland, and settled in the Little Levels of what became Pocahontas County about 1765, presented as the first permanent settlement there. A great-grandson, John A. McNeel, wrote that John was born in 1745 and died in 1825, and he called his own knowledge traditional. The same history relates, as tradition, that John left after a boxing match, believing he had killed his opponent; that he fought at Point Pleasant during Dunmore's War (the book prints 1784, evidently an error); that he served in the Revolutionary War with a company from Frederick County; and that he built a church for worship. Find a Grave calls this man John McNeel Jr.; WikiTree calls him John McNeel Sr. In 2025, Joe McNeal said one of his great-great-grandfathers was born in 1745 in Virginia, before there was West Virginia. If he meant this John, the number of generations is greater than great-great-grandfather.",
+   "doubts": "Probable, not confirmed. Supporting evidence: the Pocahontas County history names John McNeel as the father of Isaac McNeel Sr., and a 2025 family recollection places a Virginia ancestor's birth in 1745. What is missing: John is Franklin's ancestor only if Paul's father Isaac is the Pocahontas Isaac, son of Isaac Sr. and Rachel. That Isaac link is itself unconfirmed, because the Pocahontas history does not name the younger Isaac's wife or children. The 1745 birth and 1825 death come from a great-grandson who called his knowledge traditional. Conflicts: Find a Grave and WikiTree disagree on whether this John is Jr. or Sr. What would settle it: first, a record confirming that Paul's father is the Pocahontas Isaac; then a record confirming that Isaac Sr. was John's son, such as a will, deed, or contemporaneous county record.",
+   "sources": [
+    "History of Pocahontas County: John McNeel",
+    "WikiTree: John McNeel Sr.",
+    "Find a Grave: Isaac McNeel (1775–1832)",
+    "Post Independent, New Castle couple keeps hometown history alive, Aug 20, 2025",
+    "History of Johnson County, Missouri (1881): Paul McNeel"
+   ],
+   "links": [
+    {
+     "label": "History of Pocahontas County: John McNeel",
+     "url": "https://archive.org/download/TollBridge/John%20McNeel_text.pdf"
+    },
+    {
+     "label": "WikiTree: John McNeel Sr.",
+     "url": "https://www.wikitree.com/wiki/McNeel-32"
+    },
+    {
+     "label": "Find a Grave: Isaac McNeel (1775–1832)",
+     "url": "https://www.findagrave.com/memorial/27527970/isaac-mcneel"
+    },
+    {
+     "label": "Post Independent, New Castle couple keeps hometown history alive, Aug 20, 2025",
+     "url": "https://www.postindependent.com/news/new-castle-couple-keeps-hometown-history-alive/"
+    },
+    {
+     "label": "History of Johnson County, Missouri (1881): Paul McNeel",
+     "url": "http://files.usgwarchives.net/mo/johnson/bios/m2540007.txt"
+    }
+   ]
+  },
+  "martha_davis": {
+   "name": "Martha Davis",
+   "initials": "MD",
+   "rel": "6TH GREAT-GRANDMOTHER",
+   "branch": "pauline",
+   "gender": "F",
+   "born": "Wales",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "Married name McNeel. The Pocahontas County history, quoting great-grandson John A. McNeel, describes Martha as a Welsh-born Calvinistic Methodist who brought a Welsh Bible and survived John by five years. He called that knowledge traditional. The same book gives her birth as 1740 in Wales on one page and 1742 in a relative's later letter. WikiTree gives Jan 28, 1743, attributed to a family Bible entry. Because those dates conflict, only Wales is used here.",
+   "doubts": "Probable, not confirmed. Supporting evidence: the Pocahontas County history presents Martha Davis as John McNeel's wife, and the traditional account says she survived him by five years. What is missing: Martha is Franklin's ancestor only through the same unconfirmed chain: Paul's father Isaac must be the Pocahontas Isaac, son of Isaac Sr. and Rachel, and Isaac Sr. must be John and Martha's son. The Pocahontas history does not name the younger Isaac's wife or children. Conflicts: birth 1740 in Wales, 1742, and Jan 28, 1743. What would settle it: confirmation of the Isaac link, plus a marriage, Bible, or church record naming Martha Davis as John's wife.",
+   "sources": [
+    "History of Pocahontas County: John McNeel",
+    "WikiTree: John McNeel Sr.",
+    "WikiTree: Paul McNeel"
+   ],
+   "links": [
+    {
+     "label": "History of Pocahontas County: John McNeel",
+     "url": "https://archive.org/download/TollBridge/John%20McNeel_text.pdf"
+    },
+    {
+     "label": "WikiTree: John McNeel Sr.",
+     "url": "https://www.wikitree.com/wiki/McNeel-32"
+    },
+    {
+     "label": "WikiTree: Paul McNeel",
+     "url": "https://www.wikitree.com/wiki/McNeel-212"
+    }
+   ]
+  },
   "elizabeth_fleckney": {
    "name": "Elizabeth Fleckney",
    "initials": "EF",
@@ -2011,6 +2664,83 @@
    ]
   ],
   [
+   "david_ernest_mcneal",
+   "nola_parrish",
+   [
+    "pauline_eccher"
+   ]
+  ],
+  [
+   "david_ernest_mcneel",
+   "mary_etta_adams",
+   [
+    "david_ernest_mcneal"
+   ]
+  ],
+  [
+   "joseph_daniel_parrish",
+   "alta_may_swaim",
+   [
+    "nola_parrish"
+   ]
+  ],
+  [
+   "paul_mcneel",
+   "permila_jane_yankee",
+   [
+    "david_ernest_mcneel"
+   ]
+  ],
+  [
+   "holland_lafayette_parrish",
+   "cynthia_j_daniel",
+   [
+    "joseph_daniel_parrish"
+   ]
+  ],
+  [
+   "isaac_mcneel",
+   "elizabeth_erich",
+   [
+    "paul_mcneel"
+   ]
+  ],
+  [
+   "david_yankee",
+   "orlena_beeler",
+   [
+    "permila_jane_yankee"
+   ]
+  ],
+  [
+   "isaac_mcneel_sr",
+   "rachel_mckeever",
+   [
+    "isaac_mcneel"
+   ]
+  ],
+  [
+   "john_mcneel",
+   "martha_davis",
+   [
+    "isaac_mcneel_sr"
+   ]
+  ],
+  [
+   "thomas_m_parrish",
+   "nancy_buckley",
+   [
+    "holland_lafayette_parrish"
+   ]
+  ],
+  [
+   "william_c_daniel",
+   null,
+   [
+    "cynthia_j_daniel"
+   ]
+  ],
+  [
    "michael_tucker",
    "loretta_sunter",
    [
@@ -2025,13 +2755,6 @@
    [
     "william_eccher",
     "unknown_4"
-   ]
-  ],
-  [
-   "unknown_19",
-   "unknown_13",
-   [
-    "pauline_eccher"
    ]
   ],
   [
@@ -2141,28 +2864,6 @@
    "unknown_25",
    [
     "unknown_11"
-   ]
-  ],
-  [
-   "unknown_15",
-   "unknown_14",
-   [
-    "unknown_13",
-    "unknown_16"
-   ]
-  ],
-  [
-   "unknown_29",
-   "unknown_16",
-   [
-    "unknown_17"
-   ]
-  ],
-  [
-   "unknown_30",
-   "unknown_17",
-   [
-    "unknown_18"
    ]
   ],
   [
@@ -2422,13 +3123,6 @@
    "unknown_22",
    [
     "jean_boyack"
-   ]
-  ],
-  [
-   "unknown_31",
-   "unknown_18",
-   [
-    "k_p"
    ]
   ],
   [
