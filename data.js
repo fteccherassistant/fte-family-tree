@@ -28,6 +28,7 @@ const PEOPLE = {
   madeline_eccher: { name: "Madeline Eccher", initials: "ME", rel: "1ST COUSIN", branch: "eccher", gender: "F", notes: "Married name Temple.", sources: ["Franklin Eccher"] },
   reese_temple: { name: "Reese Temple", initials: "RT", rel: "1ST COUSIN'S HUSBAND", branch: "eccher", gender: "M", sources: ["Franklin Eccher"] },
   robert_dubois_jr: { name: "Robert Dubois", initials: "RD", rel: "1ST COUSIN", branch: "eccher", gender: "M", notes: "Son of Robert and Elaine Dubois.", sources: ["Franklin Eccher"] },
+  jennifer_lundin: { name: "Jennifer Dubois", initials: "JD", rel: "1ST COUSIN", branch: "eccher", gender: "F", notes: "Married name Lundin. Daughter of Robert and Elaine Dubois.", probable: true, doubts: "Identified only from people-search aggregator records (Spokeo/PeopleWin) listing Jennifer Anne Lundin, nee Dubois, of Grand Junction/Durango CO, with Elaine and Robert Dubois as relatives. Not yet confirmed by Franklin or a primary source, and Elaine's second daughter is still unidentified.", sources: ["People-search records (Spokeo, PeopleWin)"] },
   tyler_olson: { name: "Tyler Alan Olson", initials: "TAO", rel: "1ST COUSIN", branch: "eccher", gender: "M", born: "November 25, 1985", died: "July 22, 2011", sources: ["Tyler Alan Olson obituary, Horan & McConaty Funeral Service"] },
   chris_olson: { name: "Chris Olson", initials: "CO", rel: "1ST COUSIN", branch: "eccher", gender: "M", sources: ["Tyler Alan Olson obituary, Horan & McConaty Funeral Service"] },
   cortney_bills: { name: "Cortney Bills", initials: "CB", rel: "3RD COUSIN", branch: "osborne", gender: "F", notes: "DNA match on 23andMe.", sources: ["23andMe family tree"] },
@@ -343,7 +344,7 @@ const COUPLES = [
   ['amasa_tucker', 'annetta_anderson', []],
   ['amasa_tucker', 'rebecca_winters', []],
   ['greg_olson', 'terri_eccher', ['tyler_olson', 'chris_olson']],
-  ['robert_dubois', 'elaine_eccher', ['robert_dubois_jr']],
+  ['robert_dubois', 'elaine_eccher', ['robert_dubois_jr', 'jennifer_lundin']],
   ['michael_eccher', 'suzanne_eccher', ['rachael_eccher', 'madeline_eccher']],
   ['reese_temple', 'madeline_eccher', []],
 ];

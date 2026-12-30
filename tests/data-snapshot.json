@@ -176,6 +176,19 @@
     "Franklin Eccher"
    ]
   },
+  "jennifer_lundin": {
+   "name": "Jennifer Dubois",
+   "initials": "JD",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "F",
+   "notes": "Married name Lundin. Daughter of Robert and Elaine Dubois.",
+   "probable": true,
+   "doubts": "Identified only from people-search aggregator records (Spokeo/PeopleWin) listing Jennifer Anne Lundin, nee Dubois, of Grand Junction/Durango CO, with Elaine and Robert Dubois as relatives. Not yet confirmed by Franklin or a primary source, and Elaine's second daughter is still unidentified.",
+   "sources": [
+    "People-search records (Spokeo, PeopleWin)"
+   ]
+  },
   "tyler_olson": {
    "name": "Tyler Alan Olson",
    "initials": "TAO",
@@ -4306,7 +4319,8 @@
    "robert_dubois",
    "elaine_eccher",
    [
-    "robert_dubois_jr"
+    "robert_dubois_jr",
+    "jennifer_lundin"
    ]
   ],
   [
