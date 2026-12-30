@@ -166,6 +166,16 @@
     "23andMe family tree"
    ]
   },
+  "grace_greenwald": {
+   "name": "Grace Greenwald",
+   "initials": "GG",
+   "rel": "WIFE",
+   "branch": "center",
+   "gender": "F",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
   "one_love": {
    "name": "One23me Love",
    "initials": "OL",
@@ -3858,6 +3868,11 @@
     "josephine_eccher",
     "franklin"
    ]
+  ],
+  [
+   "franklin",
+   "grace_greenwald",
+   []
   ],
   [
    "frank_gorsek",

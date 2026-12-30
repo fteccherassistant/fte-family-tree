@@ -1,6 +1,6 @@
 # Eccher Family Tree
 
-Franklin Eccher's family tree: 215 people across ten generations, back to Thomas Allred (7th great-grandfather). Built from Franklin's 23andMe family tree, with sourced McNeal and Parrish ancestors added above Pauline McNeal, and sourced Eccher, Battisti, and Benedetti ancestors added above William Eccher.
+Franklin Eccher's family tree: 216 people across ten generations, back to Thomas Allred (7th great-grandfather). Built from Franklin's 23andMe family tree, with sourced McNeal and Parrish ancestors added above Pauline McNeal, and sourced Eccher, Battisti, and Benedetti ancestors added above William Eccher.
 
 The site code is adapted, with permission, from Max Greenwald's [greenwald-family-tree](https://github.com/MaxGreenwald/greenwald-family-tree).
 

@@ -27,6 +27,7 @@ const PEOPLE = {
   cortney_bills: { name: "Cortney Bills", initials: "CB", rel: "3RD COUSIN", branch: "osborne", gender: "F", notes: "DNA match on 23andMe.", sources: ["23andMe family tree"] },
   ashlee_hoyt: { name: "Ashlee Hoyt", initials: "AH", rel: "3RD COUSIN", branch: "osborne", gender: "F", notes: "DNA match on 23andMe.", sources: ["23andMe family tree"] },
   franklin: { name: "Franklin Eccher", initials: "FE", rel: "YOU", branch: "center", gender: "M", sources: ["23andMe family tree"] },
+  grace_greenwald: { name: "Grace Greenwald", initials: "GG", rel: "WIFE", branch: "center", gender: "F", sources: ["Franklin Eccher"] },
   one_love: { name: "One23me Love", initials: "OL", rel: "1ST COUSIN", branch: "eccher", gender: "M", notes: "DNA match on 23andMe.", sources: ["23andMe family tree"] },
 
   // === GEN 1 - Parents ===
@@ -288,6 +289,7 @@ const COUPLES = [
   ['unknown_10', 'unknown_25', ['unknown_11']],
   ['anton_sterlaker', 'anna_gorcic', ['sophia_sterlaker', 'annie_sterlaker', 'albert_sterlaker', 'julie_sterlaker']],
   ['douglas_eccher', 'lori_tucker', ['josephine_eccher', 'franklin']],
+  ['franklin', 'grace_greenwald', []],
   ['frank_gorsek', 'helen_gorsek', ['anna_gorcic']],
   ['niels_beck', 'maria_simonsen', ['anne_margaret', 'simon_beck', 'erastus_beck', 'annie_beck']],
   ['william_primett', 'ann_osborne', ['william_osborne']],
