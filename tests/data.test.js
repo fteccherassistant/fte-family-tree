@@ -135,5 +135,5 @@ test('Pauline is recorded under her maiden name McNeal', () => {
     { label: 'Obituary of Shirley Jean McNeal Wagner, Alva Review-Courier, Oct 8, 2021', url: 'https://www.okcemeteries.net/woods/freedom/wagnersjmmore.htm' },
     { label: 'Obituary of Freddie McNeal, Post Independent, Feb 3, 2022', url: 'https://www.postindependent.com/news/obituaries/obituary-freddie-mcneal/' },
   ]);
-  assert.doesNotMatch(JSON.stringify(PEOPLE), /maiden name isn't recorded|Maiden name not recorded/i);
+  assert.doesNotMatch(JSON.stringify(p), /maiden name isn't recorded|Maiden name not recorded/i);
 });

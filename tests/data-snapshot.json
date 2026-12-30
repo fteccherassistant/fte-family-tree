@@ -218,6 +218,69 @@
     "23andMe family tree"
    ]
   },
+  "terri_eccher": {
+   "name": "Terri Eccher",
+   "initials": "TE",
+   "rel": "AUNT",
+   "branch": "eccher",
+   "gender": "F",
+   "notes": "Married name Olson.",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "elaine_eccher": {
+   "name": "Elaine Eccher",
+   "initials": "EE",
+   "rel": "AUNT",
+   "branch": "eccher",
+   "gender": "F",
+   "notes": "Married name Dubois.",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "michael_eccher": {
+   "name": "Michael Eccher",
+   "initials": "ME",
+   "rel": "UNCLE",
+   "branch": "eccher",
+   "gender": "M",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "greg_olson": {
+   "name": "Greg Olson",
+   "initials": "GO",
+   "rel": "UNCLE BY MARRIAGE",
+   "branch": "eccher",
+   "gender": "M",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "robert_dubois": {
+   "name": "Robert Dubois",
+   "initials": "RD",
+   "rel": "UNCLE BY MARRIAGE",
+   "branch": "eccher",
+   "gender": "M",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
+  "suzanne_eccher": {
+   "name": "Suzanne Eccher",
+   "initials": "SE",
+   "rel": "AUNT BY MARRIAGE",
+   "branch": "eccher",
+   "gender": "F",
+   "notes": "Married name; maiden name not recorded.",
+   "sources": [
+    "Franklin Eccher"
+   ]
+  },
   "unknown_12": {
    "name": "Unknown",
    "initials": "?",
@@ -3561,7 +3624,10 @@
    "pauline_eccher",
    [
     "douglas_eccher",
-    "unknown_1"
+    "unknown_1",
+    "terri_eccher",
+    "elaine_eccher",
+    "michael_eccher"
    ]
   ],
   [
@@ -4162,6 +4228,21 @@
   [
    "amasa_tucker",
    "rebecca_winters",
+   []
+  ],
+  [
+   "greg_olson",
+   "terri_eccher",
+   []
+  ],
+  [
+   "robert_dubois",
+   "elaine_eccher",
+   []
+  ],
+  [
+   "michael_eccher",
+   "suzanne_eccher",
    []
   ]
  ]

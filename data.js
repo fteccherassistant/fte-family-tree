@@ -34,6 +34,12 @@ const PEOPLE = {
   douglas_eccher: { name: "Douglas Eccher", initials: "DE", rel: "FATHER", branch: "eccher", gender: "M", sources: ["23andMe family tree"] },
   lori_tucker: { name: "Lori Tucker", initials: "LT", rel: "MOTHER", branch: "tucker", gender: "F", notes: "Married name Eccher.", sources: ["23andMe family tree"] },
   unknown_1: { name: "Unknown", initials: "?", rel: "AUNT/UNCLE", branch: "eccher", notes: "Not named in the 23andMe tree. Kept because they connect named relatives.", sources: ["23andMe family tree"] },
+  terri_eccher: { name: "Terri Eccher", initials: "TE", rel: "AUNT", branch: "eccher", gender: "F", notes: "Married name Olson.", sources: ["Franklin Eccher"] },
+  elaine_eccher: { name: "Elaine Eccher", initials: "EE", rel: "AUNT", branch: "eccher", gender: "F", notes: "Married name Dubois.", sources: ["Franklin Eccher"] },
+  michael_eccher: { name: "Michael Eccher", initials: "ME", rel: "UNCLE", branch: "eccher", gender: "M", sources: ["Franklin Eccher"] },
+  greg_olson: { name: "Greg Olson", initials: "GO", rel: "UNCLE BY MARRIAGE", branch: "eccher", gender: "M", sources: ["Franklin Eccher"] },
+  robert_dubois: { name: "Robert Dubois", initials: "RD", rel: "UNCLE BY MARRIAGE", branch: "eccher", gender: "M", sources: ["Franklin Eccher"] },
+  suzanne_eccher: { name: "Suzanne Eccher", initials: "SE", rel: "AUNT BY MARRIAGE", branch: "eccher", gender: "F", notes: "Married name; maiden name not recorded.", sources: ["Franklin Eccher"] },
   unknown_12: { name: "Unknown", initials: "?", rel: "2ND COUSIN ONCE REMOVED'S SPOUSE", branch: "osborne", notes: "Not named in the 23andMe tree. Kept because they connect named relatives.", sources: ["23andMe family tree"] },
   unknown_20: { name: "Unknown", initials: "?", rel: "RELATIVE BY MARRIAGE", branch: "eccher", notes: "Not named in the 23andMe tree. Kept because they connect named relatives.", sources: ["23andMe family tree"] },
   jodi_tucker: { name: "Jodi Tucker", initials: "JT", rel: "AUNT", branch: "tucker", gender: "F", notes: "Married name Young.", sources: ["23andMe family tree"] },
@@ -250,7 +256,7 @@ const PEOPLE = {
 
 // [parent A, parent B (or null), [children]]. A couple with no children listed is a partnership.
 const COUPLES = [
-  ['william_eccher', 'pauline_eccher', ['douglas_eccher', 'unknown_1']],
+  ['william_eccher', 'pauline_eccher', ['douglas_eccher', 'unknown_1', 'terri_eccher', 'elaine_eccher', 'michael_eccher']],
   ['david_ernest_mcneal', 'nola_parrish', ['pauline_eccher']],
   ['david_ernest_mcneel', 'mary_etta_adams', ['david_ernest_mcneal']],
   ['joseph_daniel_parrish', 'alta_may_swaim', ['nola_parrish']],
@@ -330,6 +336,9 @@ const COUPLES = [
   ['john_prazen', 'mary_sunter', []],
   ['amasa_tucker', 'annetta_anderson', []],
   ['amasa_tucker', 'rebecca_winters', []],
+  ['greg_olson', 'terri_eccher', []],
+  ['robert_dubois', 'elaine_eccher', []],
+  ['michael_eccher', 'suzanne_eccher', []],
 ];
 
 // Newspaper clippings: { person_id, name, publication, date, text_excerpt, image_file, source_url }
