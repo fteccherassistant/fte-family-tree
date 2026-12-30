@@ -183,10 +183,19 @@
    "branch": "eccher",
    "gender": "F",
    "notes": "Married name Lundin. Daughter of Robert and Elaine Dubois.",
-   "probable": true,
-   "doubts": "Identified only from people-search aggregator records (Spokeo/PeopleWin) listing Jennifer Anne Lundin, nee Dubois, of Grand Junction/Durango CO, with Elaine and Robert Dubois as relatives. Not yet confirmed by Franklin or a primary source, and Elaine's second daughter is still unidentified.",
    "sources": [
-    "People-search records (Spokeo, PeopleWin)"
+    "Franklin Eccher"
+   ]
+  },
+  "meghan_dubois": {
+   "name": "Meghan Dubois",
+   "initials": "MD",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "F",
+   "notes": "Daughter of Robert and Elaine Dubois.",
+   "sources": [
+    "Franklin Eccher"
    ]
   },
   "tyler_olson": {
@@ -4320,7 +4329,8 @@
    "elaine_eccher",
    [
     "robert_dubois_jr",
-    "jennifer_lundin"
+    "jennifer_lundin",
+    "meghan_dubois"
    ]
   ],
   [
