@@ -621,24 +621,134 @@
     }
    ]
   },
-  "unknown_2": {
-   "name": "Unknown",
-   "initials": "?",
-   "rel": "GREAT-GRANDPARENT",
+  "william_louis_eccher": {
+   "name": "William Louis Eccher",
+   "initials": "WLE",
+   "rel": "GREAT-GRANDFATHER",
    "branch": "eccher",
-   "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
+   "gender": "M",
+   "born": "May 26, 1899",
+   "died": "Mar 3, 1988",
+   "notes": "Franklin Eccher confirmed, from family knowledge in Dec 2026, that William Louis Eccher was the father of Franklin's grandfather William Eccher. SortedByName's Social Security NUMIDENT compilation and Find a Grave give birth on May 26, 1899. FamilySearch gives the same date, places the birth in Garfield County, Colorado, and names his parents as Giuseppe Eccher and Catterina Battisti. A Genealogy.com user tree gives March 1899; May 26, 1899, is used here because NUMIDENT, Find a Grave, and FamilySearch agree, and March 1899 is the alternative. Death is Mar 3, 1988, from NUMIDENT and FamilySearch, which says Silt. Find a Grave gives Dec 20, 1987; Mar 3, 1988, is used because NUMIDENT and FamilySearch agree, and Dec 20, 1987, is the alternative. Domenica's Denver Post obituary says she married William Louis Eccher on Nov 7, 1925; FamilySearch gives the same date. The 1950 census image, Garfield County enumeration district 23-17, sheet 1, enumerated Apr 23, 1950, lists \"Eccher, William H.\", head, white, male, 50, married, born Colorado, occupation coal miner, coal mine, private worker. Age 50 fits a May 1899 birth. The middle initial is written H, not L; that may be a census taker's error or a different middle name, and it is not resolved. The header names New Castle, although the family is otherwise associated with Silt. The census does not say Italy. SortedByName listings for children Elizabeth Marie and Robert Lee give Silt as the birthplace. The 2014 Post Independent article calls William the eldest surviving son of Joseph and Katherine, says he helped burn down the cabins at Spring Gulch as a teenager, that the family settled on Silt Mesa, and that William, despite only an eighth-grade education, helped oversee construction of mines in South Canyon. COGenWeb says he was mayor of Silt; that claim is unconfirmed and is not treated as established. Find a Grave places burial at Rosebud Cemetery, Glenwood Springs. No military service was found. No Colorado birth, census, or death record image naming Joseph and Katherine as William Louis's parents was viewed for this tree. FamilySearch is user-contributed. The 2014 article and the Genealogy.com tree also name Joseph and Katherine as his parents.",
    "sources": [
-    "23andMe family tree"
+    "Franklin Eccher, family knowledge, Dec 29, 2026",
+    "SortedByName, Eccher index, page 5",
+    "Find a Grave search, William Louis Eccher",
+    "FamilySearch, William Louis Eccher",
+    "Genealogy.com user tree, William Eccher",
+    "Obituary of Domenica Maria Eccher, Denver Post, posted Jan 3, 2000",
+    "FamilySearch, Domenica Maria Benedetti",
+    "1950 census image, Garfield County, ED 23-17, sheet 1",
+    "SortedByName, Eccher index, page 2",
+    "Gone, but not Forgotten, Post Independent, May 25, 2014",
+    "COGenWeb Garfield County, William Louis Eccher",
+    "Find a Grave, Rosebud Cemetery, Eccher memorials"
+   ],
+   "links": [
+    {
+     "label": "SortedByName, Eccher index, page 5",
+     "url": "https://sortedbyname.com/letter_e/eccher/index_5.html"
+    },
+    {
+     "label": "Find a Grave search, William Louis Eccher",
+     "url": "https://www.findagrave.com/memorial/search?firstname=William&middlename=Louis&lastname=Eccher"
+    },
+    {
+     "label": "FamilySearch, William Louis Eccher",
+     "url": "https://ancestors.familysearch.org/en/GW23-W1S/william-louis-eccher-1899-1988"
+    },
+    {
+     "label": "Genealogy.com user tree, William Eccher",
+     "url": "https://www.genealogy.com/ftm/e/c/c/Jan-Eccher/WEBSITE-0001/UHP-0644.html"
+    },
+    {
+     "label": "Obituary of Domenica Maria Eccher, Denver Post, posted Jan 3, 2000",
+     "url": "https://extras.denverpost.com/News/obits/ecch0103.htm"
+    },
+    {
+     "label": "FamilySearch, Domenica Maria Benedetti",
+     "url": "https://ancestors.familysearch.org/en/GW23-JYT/domenica-maria-benedetti-1907-1999"
+    },
+    {
+     "label": "1950 census image, Garfield County, ED 23-17, sheet 1",
+     "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Colorado%2F43290879-Colorado-145049%2F43290879-Colorado-145049-0002.jpg/full/3000,/0/default.jpg"
+    },
+    {
+     "label": "SortedByName, Eccher index, page 2",
+     "url": "https://sortedbyname.com/letter_e/eccher/index_2.html"
+    },
+    {
+     "label": "Gone, but not Forgotten, Post Independent, May 25, 2014",
+     "url": "https://www.postindependent.com/news/local/gone-but-not-forgotten/"
+    },
+    {
+     "label": "COGenWeb Garfield County, William Louis Eccher",
+     "url": "https://cogenweb.org/garfield/firstfamilies/eccherwilliam.html"
+    },
+    {
+     "label": "Find a Grave, Rosebud Cemetery, Eccher memorials",
+     "url": "https://www.findagrave.com/cemetery/57520/memorial-search?firstname=&lastname=Eccher"
+    }
    ]
   },
-  "unknown_3": {
-   "name": "Unknown",
-   "initials": "?",
-   "rel": "GREAT-GRANDPARENT",
+  "domenica_maria_benedetti": {
+   "name": "Domenica Maria Benedetti",
+   "initials": "DMB",
+   "rel": "GREAT-GRANDMOTHER",
    "branch": "eccher",
-   "notes": "Not named in the 23andMe tree. Kept because they connect named relatives.",
+   "gender": "F",
+   "born": "Mar 25, 1907, Delagua, Colorado",
+   "died": "Dec 24, 1999",
+   "notes": "Married name Eccher. Also called Minnie. Franklin Eccher confirmed, from family knowledge in Dec 2026, that Domenica Maria Benedetti was the mother of Franklin's grandfather William Eccher. The Denver Post obituary posted Jan 3, 2000, says she was born Mar 25, 1907, in Delago, married William Louis Eccher on Nov 7, 1925, died Dec 24, and was buried at Rosebud Cemetery in Glenwood Springs. SortedByName's NUMIDENT compilation gives Delagua and names her parents as Giovanni Benedetti and Carolina Benedetti. Delagua is an extinct coal town in Las Animas County. The obituary's Delago is treated as the same place. Death is Dec 24, 1999, from the obituary and Find a Grave. NUMIDENT gives Dec 1, 1999; Dec 24 is used because the obituary and Find a Grave agree, and Dec 1 is the alternative. Louis Bendetti's 2005 obituary names a sister Minnie Eccher. In 1950 the census lists \"Minnie M.\", wife, white, female, 43, married, born Colorado; age 43 fits a March 1907 birth. Teresa's and Louis's obituaries place the Benedetti family in Delagua. FamilySearch gives the same marriage date. Carolina's Find a Grave memorial lists Domenica as a daughter.",
    "sources": [
-    "23andMe family tree"
+    "Franklin Eccher, family knowledge, Dec 29, 2026",
+    "Obituary of Domenica Maria Eccher, Denver Post, posted Jan 3, 2000",
+    "SortedByName, Eccher index, page 2",
+    "Delagua, Colorado, Wikipedia",
+    "Post Independent obituaries, Oct 25, 2005, including Louis J. \"Firp\" Bendetti",
+    "1950 census image, Garfield County, ED 23-17, sheet 1",
+    "Obituary of Teresa Benedetti Antonelli, Post Independent, Jan 12, 2003",
+    "FamilySearch, Domenica Maria Benedetti",
+    "Find a Grave, Carolina Maria \"Caroline\" Bendetti",
+    "Find a Grave, Rosebud Cemetery, Eccher memorials"
+   ],
+   "links": [
+    {
+     "label": "Obituary of Domenica Maria Eccher, Denver Post, posted Jan 3, 2000",
+     "url": "https://extras.denverpost.com/News/obits/ecch0103.htm"
+    },
+    {
+     "label": "SortedByName, Eccher index, page 2",
+     "url": "https://sortedbyname.com/letter_e/eccher/index_2.html"
+    },
+    {
+     "label": "Delagua, Colorado, Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Delagua,_Colorado"
+    },
+    {
+     "label": "Post Independent obituaries, Oct 25, 2005, including Louis J. \"Firp\" Bendetti",
+     "url": "https://www.postindependent.com/news/obituaries-10/"
+    },
+    {
+     "label": "1950 census image, Garfield County, ED 23-17, sheet 1",
+     "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Colorado%2F43290879-Colorado-145049%2F43290879-Colorado-145049-0002.jpg/full/3000,/0/default.jpg"
+    },
+    {
+     "label": "Obituary of Teresa Benedetti Antonelli, Post Independent, Jan 12, 2003",
+     "url": "https://www.postindependent.com/news/teresina-teresa-antonia-benedetti-antonelli/"
+    },
+    {
+     "label": "FamilySearch, Domenica Maria Benedetti",
+     "url": "https://ancestors.familysearch.org/en/GW23-JYT/domenica-maria-benedetti-1907-1999"
+    },
+    {
+     "label": "Find a Grave, Carolina Maria \"Caroline\" Bendetti",
+     "url": "https://www.findagrave.com/memorial/54366415/carolina_maria-bendetti"
+    },
+    {
+     "label": "Find a Grave, Rosebud Cemetery, Eccher memorials",
+     "url": "https://www.findagrave.com/cemetery/57520/memorial-search?firstname=&lastname=Eccher"
+    }
    ]
   },
   "floyd_tucker": {
@@ -1016,6 +1126,202 @@
     "23andMe family tree"
    ]
   },
+  "giuseppe_eccher": {
+   "name": "Giuseppe (Joseph W.) Eccher",
+   "initials": "GJE",
+   "rel": "2ND GREAT-GRANDFATHER",
+   "branch": "eccher",
+   "gender": "M",
+   "born": "Sep 18, 1861, Segonzano",
+   "died": "May 2, 1928, Glenwood Springs, Colorado",
+   "notes": "The Nati in Trentino parish index lists Giuseppe Eccher, born Sep 18, 1861, parish Segonzano – SS. Trinità, father Pietro, mother Maddalena Casagrande. Find a Grave lists Joseph W Eccher, Sep 18, 1861 – May 2, 1928, Glenwood Springs. FamilySearch gives the same birth date and parish, parents Pietro Eccher and Maddalena Domenica Casagranda, marriage Mar 15, 1894, at Montesover, Sover, residence at Gulch, Pitkin County, Colorado, in 1910, and death in 1927 at Silt. Death is recorded here as May 2, 1928, from Find a Grave, because that compilation gives a day and a burial place; FamilySearch's 1927 is the alternative. COGenWeb gives Joseph's birth as about 1862; Sep 18, 1861, is used because the parish index, Find a Grave, and FamilySearch agree. FamilySearch's \"Gulch, Pitkin County\" is not explained; the 2014 article places the family at Spring Gulch, west of Carbondale. Segonzano was in the Tyrolean Alps, then part of the Austrian Tyrol. The 2014 article says Joseph and Katherine were both from the Tyrolean Alps and came directly to Colorado through Ellis Island. The Marion/Spring Gulch Cemetery transcription lists Alfred (May 15, 1897 – Aug 13, 1906) and Josephine L. (Feb 27, 1896 – Oct 17, 1896) as children of Joseph and Katherine Eccher. The 2014 article says Katherine and Joseph Eccher are interred at Rosebud Cemetery. Parentage of William Louis: FamilySearch names Giuseppe and Catterina as his parents; the 2014 article calls William their eldest surviving son; the Genealogy.com tree names Joseph W. Eccher and Catherine Battista. Remaining caveat: FamilySearch is user-contributed, and no Colorado birth, census, or death record image naming William Louis's parents was viewed. The match of the immigrant to the parish entry rests on the exact birth date and the name.",
+   "sources": [
+    "Nati in Trentino parish birth index",
+    "Find a Grave search, Joseph W Eccher",
+    "FamilySearch, Giuseppe Eccher",
+    "COGenWeb Garfield County, William Louis Eccher",
+    "Gone, but not Forgotten, Post Independent, May 25, 2014",
+    "Marion/Spring Gulch Cemetery transcription",
+    "Find a Grave, Rosebud Cemetery, Eccher memorials",
+    "FamilySearch, William Louis Eccher",
+    "Genealogy.com user tree, William Eccher"
+   ],
+   "links": [
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    },
+    {
+     "label": "Find a Grave search, Joseph W Eccher",
+     "url": "https://www.findagrave.com/memorial/search?firstname=Joseph&middlename=W&lastname=Eccher"
+    },
+    {
+     "label": "FamilySearch, Giuseppe Eccher",
+     "url": "https://ancestors.familysearch.org/en/KLXZ-KM1/giuseppe-eccher-1861-1927"
+    },
+    {
+     "label": "COGenWeb Garfield County, William Louis Eccher",
+     "url": "https://cogenweb.org/garfield/firstfamilies/eccherwilliam.html"
+    },
+    {
+     "label": "Gone, but not Forgotten, Post Independent, May 25, 2014",
+     "url": "https://www.postindependent.com/news/local/gone-but-not-forgotten/"
+    },
+    {
+     "label": "Marion/Spring Gulch Cemetery transcription",
+     "url": "https://www.cogenweb.org/garfield/cemeteries/Cemeteriesoriginal/Cemetery-MarionSpringGulch.html"
+    },
+    {
+     "label": "Find a Grave, Rosebud Cemetery, Eccher memorials",
+     "url": "https://www.findagrave.com/cemetery/57520/memorial-search?firstname=&lastname=Eccher"
+    },
+    {
+     "label": "FamilySearch, William Louis Eccher",
+     "url": "https://ancestors.familysearch.org/en/GW23-W1S/william-louis-eccher-1899-1988"
+    },
+    {
+     "label": "Genealogy.com user tree, William Eccher",
+     "url": "https://www.genealogy.com/ftm/e/c/c/Jan-Eccher/WEBSITE-0001/UHP-0644.html"
+    }
+   ]
+  },
+  "catterina_battisti": {
+   "name": "Catterina (Katherine) Battisti",
+   "initials": "CB",
+   "rel": "2ND GREAT-GRANDMOTHER",
+   "branch": "eccher",
+   "gender": "F",
+   "born": "Aug 4, 1870, Montesover, Sover",
+   "died": "May 14, 1958",
+   "notes": "Married name Eccher. The parish index lists Catterina Battisti, born Aug 4, 1870, parish Montesover – S. Leonardo (Sover), father Giambattista, mother Cattarina Zancanella. Find a Grave lists Katherine Battisti Eccher, Aug 4, 1870 – May 14, 1958, Rosebud Cemetery. FamilySearch gives the same birth date and place, parents Giovanni Battista Battisti and Cattarina Maddalena Zancanella, and residences at Gulch in 1910 and Silt in 1940. The Genealogy.com tree calls her Catherine Battista; Battisti is used because the parish index and Find a Grave agree. The 2014 article says she and Joseph were from the Tyrolean Alps, came through Ellis Island, and that Katherine outlived her husband and three of her children and never strayed far from home again. The Marion/Spring Gulch transcription names Joseph and Katherine as parents of Alfred and Josephine. Parentage of William Louis has the same remaining caveat as Joseph's entry: no Colorado record image naming the parents was viewed, and the parish match rests on the exact birth date and the name.",
+   "sources": [
+    "Nati in Trentino parish birth index",
+    "Find a Grave, Rosebud Cemetery, Eccher memorials",
+    "FamilySearch, Catterina Battisti",
+    "Genealogy.com user tree, William Eccher",
+    "Gone, but not Forgotten, Post Independent, May 25, 2014",
+    "Marion/Spring Gulch Cemetery transcription",
+    "FamilySearch, William Louis Eccher"
+   ],
+   "links": [
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    },
+    {
+     "label": "Find a Grave, Rosebud Cemetery, Eccher memorials",
+     "url": "https://www.findagrave.com/cemetery/57520/memorial-search?firstname=&lastname=Eccher"
+    },
+    {
+     "label": "FamilySearch, Catterina Battisti",
+     "url": "https://ancestors.familysearch.org/en/9JG8-FNF/catterina-battisti-1870-1958"
+    },
+    {
+     "label": "Genealogy.com user tree, William Eccher",
+     "url": "https://www.genealogy.com/ftm/e/c/c/Jan-Eccher/WEBSITE-0001/UHP-0644.html"
+    },
+    {
+     "label": "Gone, but not Forgotten, Post Independent, May 25, 2014",
+     "url": "https://www.postindependent.com/news/local/gone-but-not-forgotten/"
+    },
+    {
+     "label": "Marion/Spring Gulch Cemetery transcription",
+     "url": "https://www.cogenweb.org/garfield/cemeteries/Cemeteriesoriginal/Cemetery-MarionSpringGulch.html"
+    },
+    {
+     "label": "FamilySearch, William Louis Eccher",
+     "url": "https://ancestors.familysearch.org/en/GW23-W1S/william-louis-eccher-1899-1988"
+    }
+   ]
+  },
+  "giovanni_vigilio_benedetti": {
+   "name": "Giovanni Vigilio Benedetti",
+   "initials": "GVB",
+   "rel": "2ND GREAT-GRANDFATHER",
+   "branch": "eccher",
+   "gender": "M",
+   "born": "Feb 7, 1873, Segonzano",
+   "died": "Jan 27, 1936",
+   "notes": "The surname appears as Benedetti and Bendetti. The parish index lists Giovanni Vigilio Benedetti, born Feb 7, 1873, parish Segonzano – SS. Trinità, father Vigilio, mother Domenica Menegatti. Find a Grave lists Giovanni \"John\" Bendetti, Feb 7, 1873 – Jan 27, 1936, Rosebud Cemetery. FamilySearch gives the same birth date and place, parents Vigilio Benedetti and Domenica Rosa Menegatti, marriage to Carolina on Dec 23, 1901, at Trinidad, Las Animas County, Colorado, and residence in Silt in 1920 and 1930. Domenica's NUMIDENT listing names her father as Giovanni Benedetti. Louis's 2005 obituary says his father came to America in 1888. The parish index also lists Vigilio Giovanni Benedetti, born Dec 24, 1908, Segonzano, parents Giovanni and Carolina Benedetti; that is the same date as Louis's birth, which his obituary places during the family's stay in the Tyrol. That match supports identifying this Segonzano family with the Colorado Benedettis. Teresa's obituary says she was born Jan 3, 1904, in Berwind, spent early years in Delagua, that the family returned to Italy and came back when she was 6, and that in 1915 they moved to a farm on Silt Mesa. Louis's obituary says the family returned to Delagua in 1910 and to the Silt area about 1915, on Bendetti Lane. Find a Grave gives Louis's birthplace as Trinidad; his obituary and the Segonzano index point to a birth in the Tyrol on the same date. The Tyrol reading is preferred here because the obituary and the parish index agree.",
+   "sources": [
+    "Nati in Trentino parish birth index",
+    "Find a Grave, Rosebud Cemetery, Bendetti memorials",
+    "FamilySearch, Giovanni Vigilio Benedetti",
+    "SortedByName, Eccher index, page 2",
+    "Post Independent obituaries, Oct 25, 2005, including Louis J. \"Firp\" Bendetti",
+    "Obituary of Teresa Benedetti Antonelli, Post Independent, Jan 12, 2003",
+    "Find a Grave, Louis John Bendetti"
+   ],
+   "links": [
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    },
+    {
+     "label": "Find a Grave, Rosebud Cemetery, Bendetti memorials",
+     "url": "https://www.findagrave.com/cemetery/57520/memorial-search?firstname=&lastname=Bendetti"
+    },
+    {
+     "label": "FamilySearch, Giovanni Vigilio Benedetti",
+     "url": "https://ancestors.familysearch.org/en/LXQ5-1ND/giovanni-vigilio-benedetti-1873-1936"
+    },
+    {
+     "label": "SortedByName, Eccher index, page 2",
+     "url": "https://sortedbyname.com/letter_e/eccher/index_2.html"
+    },
+    {
+     "label": "Post Independent obituaries, Oct 25, 2005, including Louis J. \"Firp\" Bendetti",
+     "url": "https://www.postindependent.com/news/obituaries-10/"
+    },
+    {
+     "label": "Obituary of Teresa Benedetti Antonelli, Post Independent, Jan 12, 2003",
+     "url": "https://www.postindependent.com/news/teresina-teresa-antonia-benedetti-antonelli/"
+    },
+    {
+     "label": "Find a Grave, Louis John Bendetti",
+     "url": "https://www.findagrave.com/memorial/30006409/louis_john-bendetti"
+    }
+   ]
+  },
+  "carolina_catterina_benedetti": {
+   "name": "Carolina Catterina Benedetti",
+   "initials": "CCB",
+   "rel": "2ND GREAT-GRANDMOTHER",
+   "branch": "eccher",
+   "gender": "F",
+   "born": "Nov 3, 1877, Austria",
+   "died": "Nov 1950",
+   "notes": "Married name Benedetti. Maiden name also Benedetti: the parish index and FamilySearch name her father as Cristano Benedetti, so she and Giovanni shared a surname before marriage. The parish index lists Carolina Catterina Benedetti, born Nov 3, 1877, parish Segonzano – SS. Trinità, father Cristano, mother Maria Andreatta. Find a Grave lists Carolina Maria \"Caroline\" Bendetti, born Nov 3, 1877, Austria, died November 1950, married Giovanni in 1901, and lists Domenica as a daughter. FamilySearch gives Carolina Catterina, the same birth date, Austria, and parents Cristano Benedetti and Maria Andreatta. Carolina Catterina is used here because the parish index and FamilySearch agree; Carolina Maria is the Find a Grave alternative. Domenica's NUMIDENT listing names her mother as Carolina Benedetti. Louis's obituary says his mother Carolina came later than his father, and that her health problems prompted a return to the Tyrol. The parish index entry for a son born Dec 24, 1908, in Segonzano names parents Giovanni and Carolina Benedetti.",
+   "sources": [
+    "Nati in Trentino parish birth index",
+    "Find a Grave, Carolina Maria \"Caroline\" Bendetti",
+    "FamilySearch, Carolina Catterina Benedetti",
+    "SortedByName, Eccher index, page 2",
+    "Post Independent obituaries, Oct 25, 2005, including Louis J. \"Firp\" Bendetti"
+   ],
+   "links": [
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    },
+    {
+     "label": "Find a Grave, Carolina Maria \"Caroline\" Bendetti",
+     "url": "https://www.findagrave.com/memorial/54366415/carolina_maria-bendetti"
+    },
+    {
+     "label": "FamilySearch, Carolina Catterina Benedetti",
+     "url": "https://ancestors.familysearch.org/en/GWJG-P1F/carolina-catterina-benedetti-1877-1950"
+    },
+    {
+     "label": "SortedByName, Eccher index, page 2",
+     "url": "https://sortedbyname.com/letter_e/eccher/index_2.html"
+    },
+    {
+     "label": "Post Independent obituaries, Oct 25, 2005, including Louis J. \"Firp\" Bendetti",
+     "url": "https://www.postindependent.com/news/obituaries-10/"
+    }
+   ]
+  },
   "david_ernest_mcneel": {
    "name": "David Ernest McNeel Sr.",
    "initials": "DEM",
@@ -1388,6 +1694,246 @@
    "died": "Date unknown",
    "sources": [
     "23andMe family tree"
+   ]
+  },
+  "pietro_eccher": {
+   "name": "Pietro Eccher",
+   "initials": "PE",
+   "rel": "3RD GREAT-GRANDFATHER",
+   "branch": "eccher",
+   "gender": "M",
+   "born": "Jul 13, 1813, Segonzano",
+   "died": "Sep 17, 1891, Trento",
+   "notes": "The parish index names Pietro as the father of Giuseppe Eccher, born Sep 18, 1861, Segonzano. FamilySearch gives birth Jul 13, 1813, Segonzano, death Sep 17, 1891, Trento, and marriage to Maddalena on Apr 5, 1856, at Bedollo. Those FamilySearch dates were not independently checked against a parish image for this tree. He is well supported as Giuseppe's father by the parish index, provided the Colorado immigrant Joseph W. Eccher is the Giuseppe of that index entry. That match rests on the exact birth date Sep 18, 1861, and the name.",
+   "sources": [
+    "Nati in Trentino parish birth index",
+    "FamilySearch, Pietro Eccher",
+    "Find a Grave search, Joseph W Eccher"
+   ],
+   "links": [
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    },
+    {
+     "label": "FamilySearch, Pietro Eccher",
+     "url": "https://ancestors.familysearch.org/en/KLQ7-ZFP/pietro-eccher-1813-1891"
+    },
+    {
+     "label": "Find a Grave search, Joseph W Eccher",
+     "url": "https://www.findagrave.com/memorial/search?firstname=Joseph&middlename=W&lastname=Eccher"
+    }
+   ]
+  },
+  "maddalena_casagranda": {
+   "name": "Maddalena Domenica Casagranda",
+   "initials": "MDC",
+   "rel": "3RD GREAT-GRANDMOTHER",
+   "branch": "eccher",
+   "gender": "F",
+   "born": "Jun 3, 1831, Bedollo",
+   "died": "Aug 27, 1913, Segonzano",
+   "notes": "Married name Eccher. The parish index names Maddalena Casagrande as the mother of Giuseppe Eccher, born Sep 18, 1861. FamilySearch calls her Maddalena Domenica Casagranda, born Jun 3, 1831, Bedollo, died Aug 27, 1913, Segonzano, and married to Pietro on Apr 5, 1856, at Bedollo. Casagranda is used here as the FamilySearch form; the parish index spelling Casagrande is the alternative. The FamilySearch dates were not independently checked against a parish image. She is well supported as Giuseppe's mother by the parish index, provided Joseph W. Eccher is that Giuseppe.",
+   "sources": [
+    "Nati in Trentino parish birth index",
+    "FamilySearch, Maddalena Domenica Casagranda",
+    "FamilySearch, Pietro Eccher",
+    "Find a Grave search, Joseph W Eccher"
+   ],
+   "links": [
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    },
+    {
+     "label": "FamilySearch, Maddalena Domenica Casagranda",
+     "url": "https://ancestors.familysearch.org/en/KLSM-PNJ/maddalena-domenica-casagranda-1831-1913"
+    },
+    {
+     "label": "FamilySearch, Pietro Eccher",
+     "url": "https://ancestors.familysearch.org/en/KLQ7-ZFP/pietro-eccher-1813-1891"
+    },
+    {
+     "label": "Find a Grave search, Joseph W Eccher",
+     "url": "https://www.findagrave.com/memorial/search?firstname=Joseph&middlename=W&lastname=Eccher"
+    }
+   ]
+  },
+  "giovanni_battista_battisti": {
+   "name": "Giovanni Battista Battisti",
+   "initials": "GBB",
+   "rel": "3RD GREAT-GRANDFATHER",
+   "branch": "eccher",
+   "gender": "M",
+   "born": "Jan 19, 1830, Montesover",
+   "died": "Date unknown",
+   "notes": "The parish index names Giambattista as the father of Catterina Battisti, born Aug 4, 1870, Montesover. FamilySearch calls him Giovanni Battista Battisti, born Jan 19, 1830, Montesover, and married Apr 29, 1867, at Valcava, Segonzano. No death date was found. The FamilySearch dates were not independently checked against a parish image. He is well supported as Catterina's father by the parish index, provided Katherine Battisti Eccher is that Catterina. That match rests on the exact birth date Aug 4, 1870, and the name.",
+   "sources": [
+    "Nati in Trentino parish birth index",
+    "FamilySearch, Giovanni Battista Battisti",
+    "Find a Grave, Rosebud Cemetery, Eccher memorials"
+   ],
+   "links": [
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    },
+    {
+     "label": "FamilySearch, Giovanni Battista Battisti",
+     "url": "https://ancestors.familysearch.org/en/GQML-11R/giovanni-battista-battisti-1830"
+    },
+    {
+     "label": "Find a Grave, Rosebud Cemetery, Eccher memorials",
+     "url": "https://www.findagrave.com/cemetery/57520/memorial-search?firstname=&lastname=Eccher"
+    }
+   ]
+  },
+  "cattarina_zancanella": {
+   "name": "Cattarina Maddalena Zancanella",
+   "initials": "CMZ",
+   "rel": "3RD GREAT-GRANDMOTHER",
+   "branch": "eccher",
+   "gender": "F",
+   "born": "Aug 12, 1838, Segonzano",
+   "died": "Date unknown",
+   "notes": "Married name Battisti. The parish index names Cattarina Zancanella as the mother of Catterina Battisti, born Aug 4, 1870. FamilySearch calls her Cattarina Maddalena Zancanella, born Aug 12, 1838, Segonzano. No death date was found. The FamilySearch birth date was not independently checked against a parish image. She is well supported as Catterina's mother by the parish index, provided Katherine Battisti Eccher is that Catterina.",
+   "sources": [
+    "Nati in Trentino parish birth index",
+    "FamilySearch, Cattarina Maddalena Zancanella",
+    "Find a Grave, Rosebud Cemetery, Eccher memorials"
+   ],
+   "links": [
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    },
+    {
+     "label": "FamilySearch, Cattarina Maddalena Zancanella",
+     "url": "https://ancestors.familysearch.org/en/KL6L-Z4R/cattarina-maddalena-zancanella-1838"
+    },
+    {
+     "label": "Find a Grave, Rosebud Cemetery, Eccher memorials",
+     "url": "https://www.findagrave.com/cemetery/57520/memorial-search?firstname=&lastname=Eccher"
+    }
+   ]
+  },
+  "vigilio_benedetti": {
+   "name": "Vigilio Benedetti",
+   "initials": "VB",
+   "rel": "3RD GREAT-GRANDFATHER",
+   "branch": "eccher",
+   "gender": "M",
+   "born": "May 20, 1841, Segonzano",
+   "died": "Aug 11, 1924, Segonzano",
+   "notes": "The parish index names Vigilio as the father of Giovanni Vigilio Benedetti, born Feb 7, 1873, Segonzano. FamilySearch gives birth May 20, 1841, Segonzano, and death there Aug 11, 1924. The parish index entry for Vigilio himself, born May 20, 1841, Segonzano, reports his father as Vigilio and his mother as Dominica Vicenzi. FamilySearch instead names the father Giovanni Benedetti. That conflict is left unresolved on the father's entry. He is well supported as Giovanni Vigilio's father by the parish index, provided the Colorado immigrant is that Giovanni Vigilio. The match rests on the exact birth date Feb 7, 1873, and the name, reinforced by the Segonzano baptism of a son on Louis Bendetti's birth date.",
+   "sources": [
+    "Nati in Trentino parish birth index",
+    "FamilySearch, Vigilio Benedetti",
+    "Find a Grave, Rosebud Cemetery, Bendetti memorials",
+    "Post Independent obituaries, Oct 25, 2005, including Louis J. \"Firp\" Bendetti"
+   ],
+   "links": [
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    },
+    {
+     "label": "FamilySearch, Vigilio Benedetti",
+     "url": "https://ancestors.familysearch.org/en/LXQ5-YB5/vigilio-benedetti-1841-1924"
+    },
+    {
+     "label": "Find a Grave, Rosebud Cemetery, Bendetti memorials",
+     "url": "https://www.findagrave.com/cemetery/57520/memorial-search?firstname=&lastname=Bendetti"
+    },
+    {
+     "label": "Post Independent obituaries, Oct 25, 2005, including Louis J. \"Firp\" Bendetti",
+     "url": "https://www.postindependent.com/news/obituaries-10/"
+    }
+   ]
+  },
+  "domenica_rosa_menegatti": {
+   "name": "Domenica Rosa Menegatti",
+   "initials": "DRM",
+   "rel": "3RD GREAT-GRANDMOTHER",
+   "branch": "eccher",
+   "gender": "F",
+   "born": "Aug 27, 1840, Segonzano",
+   "died": "Date unknown",
+   "notes": "Married name Benedetti. The parish index names Domenica Menegatti as the mother of Giovanni Vigilio Benedetti, born Feb 7, 1873, and also gives her own birth as Aug 27, 1840, Segonzano, with parents Giacomo and Maddalena Menegati. FamilySearch calls her Domenica Rosa Menegatti, born Aug 27, 1840, Segonzano. No death date was found. She is well supported as Giovanni Vigilio's mother by the parish index, provided the Colorado immigrant is that Giovanni Vigilio.",
+   "sources": [
+    "Nati in Trentino parish birth index",
+    "FamilySearch, Domenica Rosa Menegatti",
+    "Find a Grave, Rosebud Cemetery, Bendetti memorials"
+   ],
+   "links": [
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    },
+    {
+     "label": "FamilySearch, Domenica Rosa Menegatti",
+     "url": "https://ancestors.familysearch.org/en/LXQ5-5SN/domenica-rosa-menegatti-1840"
+    },
+    {
+     "label": "Find a Grave, Rosebud Cemetery, Bendetti memorials",
+     "url": "https://www.findagrave.com/cemetery/57520/memorial-search?firstname=&lastname=Bendetti"
+    }
+   ]
+  },
+  "cristano_benedetti": {
+   "name": "Cristano Benedetti",
+   "initials": "CB",
+   "rel": "3RD GREAT-GRANDFATHER",
+   "branch": "eccher",
+   "gender": "M",
+   "died": "Date unknown",
+   "notes": "The parish index names Cristano as the father of Carolina Catterina Benedetti, born Nov 3, 1877, Segonzano. FamilySearch also names Cristano Benedetti as her father. No birth or death date was found. He is well supported as Carolina's father by the parish index, provided the Colorado immigrant Carolina is that Carolina. That match rests on the exact birth date Nov 3, 1877, and the name.",
+   "sources": [
+    "Nati in Trentino parish birth index",
+    "FamilySearch, Cristano Benedetti",
+    "Find a Grave, Carolina Maria \"Caroline\" Bendetti"
+   ],
+   "links": [
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    },
+    {
+     "label": "FamilySearch, Cristano Benedetti",
+     "url": "https://ancestors.familysearch.org/en/P4NJ-C92/cristano-benedetti-"
+    },
+    {
+     "label": "Find a Grave, Carolina Maria \"Caroline\" Bendetti",
+     "url": "https://www.findagrave.com/memorial/54366415/carolina_maria-bendetti"
+    }
+   ]
+  },
+  "maria_andreatta": {
+   "name": "Maria Andreatta",
+   "initials": "MA",
+   "rel": "3RD GREAT-GRANDMOTHER",
+   "branch": "eccher",
+   "gender": "F",
+   "died": "Date unknown",
+   "notes": "Married name Benedetti. The parish index names Maria Andreatta as the mother of Carolina Catterina Benedetti, born Nov 3, 1877. FamilySearch also names Maria Andreatta as her mother. No birth or death date was found. She is well supported as Carolina's mother by the parish index, provided the Colorado immigrant Carolina is that Carolina.",
+   "sources": [
+    "Nati in Trentino parish birth index",
+    "FamilySearch, Maria Andreatta",
+    "Find a Grave, Carolina Maria \"Caroline\" Bendetti"
+   ],
+   "links": [
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    },
+    {
+     "label": "FamilySearch, Maria Andreatta",
+     "url": "https://ancestors.familysearch.org/en/P4NN-KZ7/maria-andreatta-"
+    },
+    {
+     "label": "Find a Grave, Carolina Maria \"Caroline\" Bendetti",
+     "url": "https://www.findagrave.com/memorial/54366415/carolina_maria-bendetti"
+    }
    ]
   },
   "paul_mcneel": {
@@ -1832,6 +2378,298 @@
    "died": "Date unknown",
    "sources": [
     "23andMe family tree"
+   ]
+  },
+  "giacomo_eccher": {
+   "name": "Giacomo Eccher",
+   "initials": "GE",
+   "rel": "4TH GREAT-GRANDFATHER",
+   "branch": "eccher",
+   "gender": "M",
+   "born": "1770",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "FamilySearch names Giacomo Eccher, born 1770, as the father of Pietro Eccher. No other source for this link was read for this tree.",
+   "doubts": "Probable, not confirmed. Supporting evidence: FamilySearch names Giacomo Eccher, born 1770, as the father of Pietro Eccher, born Jul 13, 1813, Segonzano. What is missing: the parish index used for this tree names Pietro only as Giuseppe's father; it was not used here to confirm Pietro's own parents. No parish image, census, or other record naming Giacomo as Pietro's father was read. FamilySearch is user-contributed. Conflicts: a Genealogy.com page for a Giacomo Eccher born about 1726 in Segonzano is a different generation and is not connected here. What would settle it: a Segonzano baptism or marriage record naming Giacomo as Pietro's father, or another contemporaneous record that does the same.",
+   "sources": [
+    "FamilySearch, Pietro Eccher",
+    "Genealogy.com user tree, Giacomo Eccher",
+    "Nati in Trentino parish birth index"
+   ],
+   "links": [
+    {
+     "label": "FamilySearch, Pietro Eccher",
+     "url": "https://ancestors.familysearch.org/en/KLQ7-ZFP/pietro-eccher-1813-1891"
+    },
+    {
+     "label": "Genealogy.com user tree, Giacomo Eccher",
+     "url": "https://www.genealogy.com/ftm/e/c/c/Jan-Eccher/WEBSITE-0001/UHP-0782.html"
+    },
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    }
+   ]
+  },
+  "dorothea_casagranda": {
+   "name": "Dorothea Casagranda",
+   "initials": "DC",
+   "rel": "4TH GREAT-GRANDMOTHER",
+   "branch": "eccher",
+   "gender": "F",
+   "born": "1778",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "Married name Eccher. FamilySearch names Dorothea Casagranda, born 1778, as the mother of Pietro Eccher. No other source for this link was read for this tree.",
+   "doubts": "Probable, not confirmed. Supporting evidence: FamilySearch names Dorothea Casagranda, born 1778, as Pietro Eccher's mother. What is missing: no parish image or other record naming her as Pietro's mother was read for this tree. FamilySearch is user-contributed. Conflicts: none recorded in the sources used here. What would settle it: a Segonzano baptism or marriage record naming Dorothea as Pietro's mother.",
+   "sources": [
+    "FamilySearch, Pietro Eccher"
+   ],
+   "links": [
+    {
+     "label": "FamilySearch, Pietro Eccher",
+     "url": "https://ancestors.familysearch.org/en/KLQ7-ZFP/pietro-eccher-1813-1891"
+    }
+   ]
+  },
+  "osvaldo_casagranda": {
+   "name": "Osvaldo Casagranda",
+   "initials": "OC",
+   "rel": "4TH GREAT-GRANDFATHER",
+   "branch": "eccher",
+   "gender": "M",
+   "born": "1791",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "FamilySearch names Osvaldo Casagranda, born 1791, as the father of Maddalena Domenica Casagranda. No other source for this link was read for this tree.",
+   "doubts": "Probable, not confirmed. Supporting evidence: FamilySearch names Osvaldo Casagranda, born 1791, as the father of Maddalena Domenica Casagranda, born Jun 3, 1831, Bedollo. What is missing: the parish index names Maddalena Casagrande as Giuseppe's mother and does not, in the material used here, name Maddalena's own parents. No parish image naming Osvaldo was read. FamilySearch is user-contributed. Conflicts: none recorded in the sources used here. What would settle it: a Bedollo or Segonzano baptism record naming Osvaldo as Maddalena's father.",
+   "sources": [
+    "FamilySearch, Maddalena Domenica Casagranda",
+    "Nati in Trentino parish birth index"
+   ],
+   "links": [
+    {
+     "label": "FamilySearch, Maddalena Domenica Casagranda",
+     "url": "https://ancestors.familysearch.org/en/KLSM-PNJ/maddalena-domenica-casagranda-1831-1913"
+    },
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    }
+   ]
+  },
+  "dorotea_tessadri": {
+   "name": "Dorotea Tessadri",
+   "initials": "DT",
+   "rel": "4TH GREAT-GRANDMOTHER",
+   "branch": "eccher",
+   "gender": "F",
+   "born": "1792",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "Married name Casagranda. FamilySearch names Dorotea Tessadri, born 1792, as the mother of Maddalena Domenica Casagranda. No other source for this link was read for this tree.",
+   "doubts": "Probable, not confirmed. Supporting evidence: FamilySearch names Dorotea Tessadri, born 1792, as Maddalena Domenica Casagranda's mother. What is missing: no parish image or other record naming her as Maddalena's mother was read for this tree. FamilySearch is user-contributed. Conflicts: none recorded in the sources used here. What would settle it: a baptism record naming Dorotea as Maddalena's mother.",
+   "sources": [
+    "FamilySearch, Maddalena Domenica Casagranda"
+   ],
+   "links": [
+    {
+     "label": "FamilySearch, Maddalena Domenica Casagranda",
+     "url": "https://ancestors.familysearch.org/en/KLSM-PNJ/maddalena-domenica-casagranda-1831-1913"
+    }
+   ]
+  },
+  "cristophorus_battisti": {
+   "name": "Cristophorus Battisti",
+   "initials": "CB",
+   "rel": "4TH GREAT-GRANDFATHER",
+   "branch": "eccher",
+   "gender": "M",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "FamilySearch names Cristophorus Battisti as the father of Giovanni Battista Battisti. No dates were found, and no other source for this link was read for this tree.",
+   "doubts": "Probable, not confirmed. Supporting evidence: FamilySearch names Cristophorus Battisti as the father of Giovanni Battista Battisti, born Jan 19, 1830, Montesover. What is missing: the parish index names Giambattista as Catterina's father and does not, in the material used here, name Giambattista's own parents. No dates for Cristophorus were found. No parish image naming him was read. FamilySearch is user-contributed. Conflicts: none recorded in the sources used here. What would settle it: a Montesover baptism record naming Cristophorus as Giovanni Battista's father.",
+   "sources": [
+    "FamilySearch, Giovanni Battista Battisti",
+    "Nati in Trentino parish birth index"
+   ],
+   "links": [
+    {
+     "label": "FamilySearch, Giovanni Battista Battisti",
+     "url": "https://ancestors.familysearch.org/en/GQML-11R/giovanni-battista-battisti-1830"
+    },
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    }
+   ]
+  },
+  "catharina_battisti": {
+   "name": "Catharina Battisti",
+   "initials": "CB",
+   "rel": "4TH GREAT-GRANDMOTHER",
+   "branch": "eccher",
+   "gender": "F",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "FamilySearch names Catharina Battisti as the mother of Giovanni Battista Battisti. No dates were found, and no other source for this link was read for this tree. The shared surname is FamilySearch's wording; a maiden name was not found.",
+   "doubts": "Probable, not confirmed. Supporting evidence: FamilySearch names Catharina Battisti as Giovanni Battista Battisti's mother. What is missing: no dates, and no parish image or other record naming her as his mother, were found in the sources used here. FamilySearch is user-contributed. Conflicts: none recorded in the sources used here. What would settle it: a Montesover baptism record naming Catharina as Giovanni Battista's mother.",
+   "sources": [
+    "FamilySearch, Giovanni Battista Battisti"
+   ],
+   "links": [
+    {
+     "label": "FamilySearch, Giovanni Battista Battisti",
+     "url": "https://ancestors.familysearch.org/en/GQML-11R/giovanni-battista-battisti-1830"
+    }
+   ]
+  },
+  "domenico_zancanella": {
+   "name": "Domenico Zancanella",
+   "initials": "DZ",
+   "rel": "4TH GREAT-GRANDFATHER",
+   "branch": "eccher",
+   "gender": "M",
+   "born": "1801",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "FamilySearch names Domenico Zancanella, born 1801, as the father of Cattarina Maddalena Zancanella. No other source for this link was read for this tree.",
+   "doubts": "Probable, not confirmed. Supporting evidence: FamilySearch names Domenico Zancanella, born 1801, as the father of Cattarina Maddalena Zancanella, born Aug 12, 1838, Segonzano. What is missing: the parish index names Cattarina Zancanella as Catterina Battisti's mother and does not, in the material used here, name Cattarina Zancanella's own parents. No parish image naming Domenico was read. FamilySearch is user-contributed. Conflicts: none recorded in the sources used here. What would settle it: a Segonzano baptism record naming Domenico as Cattarina Zancanella's father.",
+   "sources": [
+    "FamilySearch, Cattarina Maddalena Zancanella",
+    "Nati in Trentino parish birth index"
+   ],
+   "links": [
+    {
+     "label": "FamilySearch, Cattarina Maddalena Zancanella",
+     "url": "https://ancestors.familysearch.org/en/KL6L-Z4R/cattarina-maddalena-zancanella-1838"
+    },
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    }
+   ]
+  },
+  "maddalena_eccher": {
+   "name": "Maddalena Eccher",
+   "initials": "ME",
+   "rel": "4TH GREAT-GRANDMOTHER",
+   "branch": "eccher",
+   "gender": "F",
+   "born": "1809",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "Married name Zancanella. FamilySearch names Maddalena Eccher, born 1809, as the mother of Cattarina Maddalena Zancanella. No other source for this link was read for this tree. She is not identified here with Maddalena Domenica Casagranda, Giuseppe Eccher's mother.",
+   "doubts": "Probable, not confirmed. Supporting evidence: FamilySearch names Maddalena Eccher, born 1809, as Cattarina Maddalena Zancanella's mother. What is missing: no parish image or other record naming her as Cattarina Zancanella's mother was read for this tree. FamilySearch is user-contributed. Conflicts: none recorded in the sources used here. What would settle it: a Segonzano baptism record naming Maddalena as Cattarina Zancanella's mother.",
+   "sources": [
+    "FamilySearch, Cattarina Maddalena Zancanella"
+   ],
+   "links": [
+    {
+     "label": "FamilySearch, Cattarina Maddalena Zancanella",
+     "url": "https://ancestors.familysearch.org/en/KL6L-Z4R/cattarina-maddalena-zancanella-1838"
+    }
+   ]
+  },
+  "giovanni_or_vigilio_benedetti": {
+   "name": "Giovanni or Vigilio Benedetti",
+   "initials": "?",
+   "rel": "4TH GREAT-GRANDFATHER",
+   "branch": "eccher",
+   "gender": "M",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "Father of Vigilio Benedetti, born May 20, 1841, Segonzano. The given name is unresolved. FamilySearch names Giovanni Benedetti, born 1799, and lists no sources. The parish index entry for Vigilio, born May 20, 1841, Segonzano, instead reports his father as Vigilio. Neither name is chosen here. FamilySearch's 1799 birth year is not entered as a fact, because it belongs to the FamilySearch identification that the parish index contradicts.",
+   "doubts": "Probable, not confirmed. Supporting evidence: FamilySearch names Giovanni Benedetti, born 1799, as the father of Vigilio Benedetti, born May 20, 1841, Segonzano, and lists no sources. The Nati in Trentino parish index entry for that same Vigilio instead reports his father as Vigilio, with mother Dominica Vicenzi. What is missing: no parish image was read that would show the father's given name in the baptism entry itself. No quick check settled the conflict. Conflicts: the father's name is Giovanni on FamilySearch and Vigilio in the parish index. The mother's name agrees. What would settle it: the Segonzano baptism entry for Vigilio, born May 20, 1841, read from the parish register or a reliable image, naming the father.",
+   "sources": [
+    "FamilySearch, Vigilio Benedetti",
+    "Nati in Trentino parish birth index"
+   ],
+   "links": [
+    {
+     "label": "FamilySearch, Vigilio Benedetti",
+     "url": "https://ancestors.familysearch.org/en/LXQ5-YB5/vigilio-benedetti-1841-1924"
+    },
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    }
+   ]
+  },
+  "domenica_vicenzi": {
+   "name": "Domenica Vicenzi",
+   "initials": "DV",
+   "rel": "4TH GREAT-GRANDMOTHER",
+   "branch": "eccher",
+   "gender": "F",
+   "born": "1804",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "Married name Benedetti. FamilySearch names Domenica Vicenzi, born 1804, as the mother of Vigilio Benedetti, and lists no sources. The parish index entry for Vigilio, born May 20, 1841, Segonzano, reports his mother as Dominica Vicenzi. The two sources agree on the mother's name. FamilySearch's 1804 birth year is used only as a compiled date.",
+   "doubts": "Probable, not confirmed. Supporting evidence: FamilySearch names Domenica Vicenzi, born 1804, as Vigilio Benedetti's mother. The parish index reports the mother as Dominica Vicenzi, so the name is supported by both sources. What is missing: no parish image of Vigilio's baptism was read for this tree, and FamilySearch lists no sources. The link is still one step removed from the immigrants, and it sits beside an unresolved conflict over the father's given name. Conflicts: FamilySearch gives Domenica; the parish index gives Dominica. That is treated as a spelling variant, not a different person. What would settle it: the Segonzano baptism entry for Vigilio, born May 20, 1841, naming the mother.",
+   "sources": [
+    "FamilySearch, Vigilio Benedetti",
+    "Nati in Trentino parish birth index"
+   ],
+   "links": [
+    {
+     "label": "FamilySearch, Vigilio Benedetti",
+     "url": "https://ancestors.familysearch.org/en/LXQ5-YB5/vigilio-benedetti-1841-1924"
+    },
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    }
+   ]
+  },
+  "giacomo_menegati": {
+   "name": "Giacomo Menegati",
+   "initials": "GM",
+   "rel": "4TH GREAT-GRANDFATHER",
+   "branch": "eccher",
+   "gender": "M",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "FamilySearch names Giacomo Menegati as the father of Domenica Rosa Menegatti. The parish index also names Giacomo Menegati as her father. No dates were found. The surname is spelled Menegati in those parent entries and Menegatti for Domenica Rosa.",
+   "doubts": "Probable, not confirmed. Supporting evidence: FamilySearch and the parish index both name Giacomo Menegati as the father of Domenica Rosa Menegatti, born Aug 27, 1840, Segonzano. That agreement makes this couple better supported than the other 4th great-grandparents on this branch. What is missing: the parish index has no per-record URL, and no parish image was read for this tree. The link is still one step removed from the immigrants. Conflicts: none on the father's name in the sources used here. What would settle it: Domenica Rosa's Segonzano baptism entry, read from the register or a reliable image, naming Giacomo as her father.",
+   "sources": [
+    "FamilySearch, Domenica Rosa Menegatti",
+    "Nati in Trentino parish birth index"
+   ],
+   "links": [
+    {
+     "label": "FamilySearch, Domenica Rosa Menegatti",
+     "url": "https://ancestors.familysearch.org/en/LXQ5-5SN/domenica-rosa-menegatti-1840"
+    },
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    }
+   ]
+  },
+  "maddalena_menegati": {
+   "name": "Maddalena Menegati",
+   "initials": "MM",
+   "rel": "4TH GREAT-GRANDMOTHER",
+   "branch": "eccher",
+   "gender": "F",
+   "died": "Date unknown",
+   "probable": true,
+   "notes": "Married name Menegati. FamilySearch names Maddalena Menegati as the mother of Domenica Rosa Menegatti. The parish index also names Maddalena Menegati as her mother. No dates were found. A maiden name was not found.",
+   "doubts": "Probable, not confirmed. Supporting evidence: FamilySearch and the parish index both name Maddalena Menegati as Domenica Rosa Menegatti's mother. That agreement makes this couple better supported than the other 4th great-grandparents on this branch. What is missing: no parish image was read for this tree, and the link is still one step removed from the immigrants. Conflicts: none on the mother's name in the sources used here. What would settle it: Domenica Rosa's Segonzano baptism entry naming Maddalena as her mother.",
+   "sources": [
+    "FamilySearch, Domenica Rosa Menegatti",
+    "Nati in Trentino parish birth index"
+   ],
+   "links": [
+    {
+     "label": "FamilySearch, Domenica Rosa Menegatti",
+     "url": "https://ancestors.familysearch.org/en/LXQ5-5SN/domenica-rosa-menegatti-1840"
+    },
+    {
+     "label": "Nati in Trentino parish birth index",
+     "url": "https://www.natitrentino.mondotrentino.net/"
+    }
    ]
   },
   "isaac_mcneel": {
@@ -2750,11 +3588,95 @@
    ]
   ],
   [
-   "unknown_3",
-   "unknown_2",
+   "william_louis_eccher",
+   "domenica_maria_benedetti",
    [
     "william_eccher",
     "unknown_4"
+   ]
+  ],
+  [
+   "giuseppe_eccher",
+   "catterina_battisti",
+   [
+    "william_louis_eccher"
+   ]
+  ],
+  [
+   "giovanni_vigilio_benedetti",
+   "carolina_catterina_benedetti",
+   [
+    "domenica_maria_benedetti"
+   ]
+  ],
+  [
+   "pietro_eccher",
+   "maddalena_casagranda",
+   [
+    "giuseppe_eccher"
+   ]
+  ],
+  [
+   "giovanni_battista_battisti",
+   "cattarina_zancanella",
+   [
+    "catterina_battisti"
+   ]
+  ],
+  [
+   "vigilio_benedetti",
+   "domenica_rosa_menegatti",
+   [
+    "giovanni_vigilio_benedetti"
+   ]
+  ],
+  [
+   "cristano_benedetti",
+   "maria_andreatta",
+   [
+    "carolina_catterina_benedetti"
+   ]
+  ],
+  [
+   "giacomo_eccher",
+   "dorothea_casagranda",
+   [
+    "pietro_eccher"
+   ]
+  ],
+  [
+   "osvaldo_casagranda",
+   "dorotea_tessadri",
+   [
+    "maddalena_casagranda"
+   ]
+  ],
+  [
+   "cristophorus_battisti",
+   "catharina_battisti",
+   [
+    "giovanni_battista_battisti"
+   ]
+  ],
+  [
+   "domenico_zancanella",
+   "maddalena_eccher",
+   [
+    "cattarina_zancanella"
+   ]
+  ],
+  [
+   "giovanni_or_vigilio_benedetti",
+   "domenica_vicenzi",
+   [
+    "vigilio_benedetti"
+   ]
+  ],
+  [
+   "giacomo_menegati",
+   "maddalena_menegati",
+   [
+    "domenica_rosa_menegatti"
    ]
   ],
   [
