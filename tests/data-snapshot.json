@@ -757,9 +757,11 @@
    "rel": "GREAT-GRANDFATHER",
    "branch": "tucker",
    "gender": "M",
+   "born": "Jul 22, 1919, Fairview, Utah",
    "died": "Date unknown",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "Biography of Floyd Berk Tucker by his son"
    ]
   },
   "unknown_5": {
@@ -779,8 +781,10 @@
    "branch": "sunter",
    "gender": "M",
    "died": "Date unknown",
+   "notes": "Wedding place unresolved. A clipping labeled December 1936, Short News Clippings.pdf p. 4, says Sophia Sterlaker of Spring Canyon and Frank Sunter of Rolapp were married by Justice R. C. Miller at his home in Castle Dale. A 50th-anniversary article, Short News Clippings.pdf p. 1, says Frank and Sophie Sunter married on December 21, 1936, at St. Anthony's in Helper. There may have been two ceremonies.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "Short News Clippings, Sunter and Sterlaker family clippings"
    ]
   },
   "unknown_7": {
@@ -809,9 +813,13 @@
    "rel": "GREAT-GRANDMOTHER",
    "branch": "osborne",
    "gender": "F",
+   "born": "Jul 17, 1919, Spring City, Sanpete County, Utah",
+   "died": "Mar 29, 1989",
    "notes": "Married name Tucker.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "Marcell Vee Osborne Tucker biography by Michael Floyd Tucker, 1959",
+    "Vurleen Allred Osborne, Brief Story of My Life, 1956"
    ]
   },
   "unknown_10": {
@@ -842,9 +850,11 @@
    "gender": "F",
    "born": "May 17, 1918",
    "died": "Oct 19, 2012",
-   "notes": "Married name Sunter.",
+   "notes": "Married name Sunter. Birth day unresolved. The caption on the Sterlekar family portrait, Scan (20), and the dates on the back of Scan (33) give May 7, 1918. The tree gives May 17, 1918. Loretta Sunter Tucker's memoir, Scan (61), p. 2, says Sophia was born in Colorado, near Walsenburg. Franklin will resolve this.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "Sterlekar family portrait caption, Scan (20)",
+    "Loretta Sunter Tucker memoir of Anna Sterlekar Markosek"
    ]
   },
   "unknown_25": {
@@ -1475,10 +1485,12 @@
    "branch": "tucker",
    "gender": "F",
    "born": "Jul 8, 1882",
-   "died": "Date unknown",
+   "died": "Sep 22, 1964, Provo, Utah",
    "notes": "Married name Tucker.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "History of Mary Malinda Peterson Tucker",
+    "Story of My Life by Francis Marion Tucker"
    ]
   },
   "francis_tucker": {
@@ -1487,9 +1499,11 @@
    "rel": "2ND GREAT-GRANDFATHER",
    "branch": "tucker",
    "gender": "M",
+   "born": "Mar 15, 1883",
    "died": "Date unknown",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "Story of My Life by Francis Marion Tucker"
    ]
   },
   "mary_oster": {
@@ -1498,10 +1512,12 @@
    "rel": "2ND GREAT-GRANDMOTHER",
    "branch": "sunter",
    "gender": "F",
-   "died": "Date unknown",
+   "born": "Apr 1, 1891",
+   "died": "Mar 13, 1956",
    "notes": "Married name Sunter.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "Memorial for Mary (Sunter) Kokal and Antone Kokal"
    ]
   },
   "frank_sunter": {
@@ -1522,10 +1538,11 @@
    "branch": "allred",
    "gender": "F",
    "born": "Dec 3, 1895, Spring City, Utah",
-   "died": "Date unknown",
+   "died": "Apr 5, 1974",
    "notes": "Married name Osborne.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "Short History of My Father Orson Carlos Allred by Vurleen Allred Osborne"
    ]
   },
   "virgus_osborne": {
@@ -1534,9 +1551,13 @@
    "rel": "2ND GREAT-GRANDFATHER",
    "branch": "osborne",
    "gender": "M",
-   "died": "Date unknown",
+   "born": "Jul 3, 1895, Spring City, Utah",
+   "died": "May 28, 1955, Salt Lake City, Utah",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "A Short History of Virgus Pratt Osborne by Vurleen Allred Osborne, 1956",
+    "Vurleen Allred Osborne, Brief Story of My Life, 1956",
+    "William and Margaret Osborne family sheet"
    ]
   },
   "anton_sterlaker": {
@@ -1546,9 +1567,11 @@
    "branch": "sterlaker",
    "gender": "M",
    "born": "Jun 13, 1885",
-   "died": "Aug 26, 1935",
+   "died": "Aug 26, 1935, Spring Glen, Utah",
+   "notes": "Birth year unresolved. His August 1935 obituary says he was born in Austria on June 13, 1883, and died aged 48. The tree and later captions on family photos, Scans (20) and (23), give June 13, 1885. The printed age of 48 fits neither year. Franklin will resolve this.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "Obituary of Tony Sterlekar, August 1935"
    ]
   },
   "anna_gorcic": {
@@ -1557,11 +1580,13 @@
    "rel": "2ND GREAT-GRANDMOTHER",
    "branch": "sterlaker",
    "gender": "F",
-   "born": "May 20, 1889",
-   "died": "Sep 13, 1967",
-   "notes": "Married name Sterlaker.",
+   "born": "May 20, 1889, Yugoslavia",
+   "died": "Sep 13, 1967, Spring Glen, Utah",
+   "notes": "Married name Sterlaker. Sources disagree about Anna's later marriage and about Frank Markosek's death. Loretta Sunter Tucker's memoir, Scan (61), pp. 3–4, says Anna was courted by Frank Markosek in 1948. Her 1967 obituary, Scan (51), says she married Frank Markosek in 1949 in Price. A clipping labeled September 1950, Short News Clippings.pdf p. 5, appears to report their marriage in Price. The obituary says Frank Markosek died in November 1954; the memoir, p. 4, says he died of a stroke in 1961. Anna also married Anthony Zaletor in Grand Junction, Colorado, in 1937 (Helper Journal, May 7, 1937).",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "Obituary of Anna Gorsek Sterlekar Markosek, 1967",
+    "Loretta Sunter Tucker memoir of Anna Sterlekar Markosek"
    ]
   },
   "william_osborne_2": {
@@ -1681,8 +1706,11 @@
    "branch": "sterlaker",
    "gender": "M",
    "died": "Date unknown",
+   "notes": "Death date unresolved. Anna's 1967 obituary, Scan (51), says Frank Markosek died in November 1954. Loretta Sunter Tucker's memoir, Scan (61), p. 4, says he died of a stroke in 1961.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "Obituary of Anna Gorsek Sterlekar Markosek, 1967",
+    "Loretta Sunter Tucker memoir of Anna Sterlekar Markosek"
    ]
   },
   "anthony_zoleta": {
@@ -2093,10 +2121,13 @@
    "rel": "3RD GREAT-GRANDMOTHER",
    "branch": "osborne",
    "gender": "F",
-   "died": "Date unknown",
+   "born": "Sep 1, 1857, Manti, Utah",
+   "died": "Jan 1, 1942",
    "notes": "Married name Beck.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "William and Margaret Osborne family sheet",
+    "Vurleen Allred Osborne, Brief Story of My Life, 1956"
    ]
   },
   "william_osborne": {
@@ -2105,9 +2136,12 @@
    "rel": "3RD GREAT-GRANDFATHER",
    "branch": "osborne",
    "gender": "M",
-   "died": "Date unknown",
+   "died": "Apr 26, 1920",
+   "notes": "Birth year unresolved: the William and Margaret Osborne family sheet gives April 25, 1851, and Vurleen Allred Osborne's 1956 autobiography gives April 25, 1857. Both give Eaton Bray, England.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "William and Margaret Osborne family sheet",
+    "Vurleen Allred Osborne, Brief Story of My Life, 1956"
    ]
   },
   "frank_gorsek": {
@@ -2138,10 +2172,13 @@
    "rel": "3RD GREAT-GRANDMOTHER",
    "branch": "tucker",
    "gender": "F",
-   "died": "Date unknown",
+   "born": "Sep 28, 1848, Ness, Hedmark, Norway",
+   "died": "Mar 12, 1923, Fairview, Utah",
    "notes": "Married name Tucker.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "History of Martha Anderson Tucker",
+    "A Sketch of My Mother's Life by Geneva Tucker Larsen, 1946"
    ]
   },
   "amasa_tucker": {
@@ -2150,9 +2187,11 @@
    "rel": "3RD GREAT-GRANDFATHER",
    "branch": "tucker",
    "gender": "M",
-   "died": "Date unknown",
+   "born": "Oct 22, 1833, Woodstock, Windham County, Connecticut",
+   "died": "Aug 3, 1906, Fairview, Utah",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "The Life Story of Amasa Tucker Sr."
    ]
   },
   "mary_nordstrom": {
@@ -2161,10 +2200,12 @@
    "rel": "3RD GREAT-GRANDMOTHER",
    "branch": "tucker",
    "gender": "F",
-   "died": "Date unknown",
+   "born": "Jul 22, 1858, Horby, Malmo, Sweden",
+   "died": "Aug 12, 1919, Fairview, Utah",
    "notes": "Married name Peterson.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "History of Mary Nordstrom Peterson by Malinda Peterson Tucker"
    ]
   },
   "lorenzo_petersen": {
@@ -2173,9 +2214,11 @@
    "rel": "3RD GREAT-GRANDFATHER",
    "branch": "tucker",
    "gender": "M",
-   "died": "Date unknown",
+   "born": "Jul 29, 1858, Ephraim, Utah",
+   "died": "Jul 23, 1921",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "Lorenzo Peterson and Mary Nordstrom family history"
    ]
   },
   "annetta_anderson": {
@@ -2207,9 +2250,12 @@
    "rel": "3RD GREAT-GRANDFATHER",
    "branch": "allred",
    "gender": "M",
-   "died": "Date unknown",
+   "born": "Feb 16, 1873, Spring City, Utah",
+   "died": "Jun 26, 1921",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "Short History of My Father Orson Carlos Allred by Vurleen Allred Osborne",
+    "Vurleen Allred Osborne, Brief Story of My Life, 1956"
    ]
   },
   "hulda_zabriskie": {
@@ -2938,9 +2984,10 @@
    "branch": "osborne",
    "gender": "F",
    "born": "Apr 9, 1834, Denmark",
-   "died": "Date unknown",
+   "died": "Sep 5, 1898, Castle Dale, Utah",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "History of Niels Rasmussen Beck"
    ]
   },
   "catherine_johnson": {
@@ -3033,10 +3080,12 @@
    "rel": "4TH GREAT-GRANDMOTHER",
    "branch": "tucker",
    "gender": "F",
-   "died": "Date unknown",
-   "notes": "Married name Tucker.",
+   "died": "Oct 1885, Fairview, Utah",
+   "notes": "Married name Tucker. Birth date unresolved. Tucker history 01 says Nancy Joy was born August 10, 1786, in Woodstock, Connecticut. Tucker history 11 says she was born February 10, 1804, in Thompson, Connecticut, and gives August 10, 1786, as the birth date of her husband James Tucker, so history 01 may have copied his date.",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "James and Nancy Joy Tucker by Colleen J. Nielson",
+    "The Life Story of Amasa Tucker Sr."
    ]
   },
   "james_tucker": {
@@ -3045,10 +3094,12 @@
    "rel": "4TH GREAT-GRANDFATHER",
    "branch": "tucker",
    "gender": "M",
-   "born": "Woodstock, Connecticut",
-   "died": "Date unknown",
+   "born": "Aug 10, 1786, Woodstock, Connecticut",
+   "died": "Jun 20, 1849, Lee County, Iowa",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "James and Nancy Joy Tucker by Colleen J. Nielson",
+    "The Life Story of Amasa Tucker Sr."
    ]
   },
   "isaac_mcneel_sr": {
@@ -3312,9 +3363,10 @@
    "rel": "5TH GREAT-GRANDMOTHER",
    "branch": "tucker",
    "gender": "F",
-   "died": "Date unknown",
+   "died": "Jun 9, 1831, Woodstock, Connecticut",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "James and Nancy Joy Tucker by Colleen J. Nielson"
    ]
   },
   "james_tucker_2": {
@@ -3323,9 +3375,10 @@
    "rel": "5TH GREAT-GRANDFATHER",
    "branch": "tucker",
    "gender": "M",
-   "died": "Date unknown",
+   "died": "Oct 14, 1825, Woodstock, Connecticut",
    "sources": [
-    "23andMe family tree"
+    "23andMe family tree",
+    "James and Nancy Joy Tucker by Colleen J. Nielson"
    ]
   },
   "john_mcneel": {
