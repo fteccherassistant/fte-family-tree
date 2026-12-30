@@ -177,14 +177,25 @@
    ]
   },
   "tyler_olson": {
-   "name": "Tyler Olson",
-   "initials": "TO",
+   "name": "Tyler Alan Olson",
+   "initials": "TAO",
    "rel": "1ST COUSIN",
    "branch": "eccher",
    "gender": "M",
-   "died": "Date unknown",
+   "born": "November 25, 1985",
+   "died": "July 22, 2011",
    "sources": [
-    "Franklin Eccher"
+    "Tyler Alan Olson obituary, Horan & McConaty Funeral Service"
+   ]
+  },
+  "chris_olson": {
+   "name": "Chris Olson",
+   "initials": "CO",
+   "rel": "1ST COUSIN",
+   "branch": "eccher",
+   "gender": "M",
+   "sources": [
+    "Tyler Alan Olson obituary, Horan & McConaty Funeral Service"
    ]
   },
   "cortney_bills": {
@@ -4287,7 +4298,8 @@
    "greg_olson",
    "terri_eccher",
    [
-    "tyler_olson"
+    "tyler_olson",
+    "chris_olson"
    ]
   ],
   [
