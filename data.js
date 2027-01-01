@@ -78,6 +78,12 @@ const PEOPLE = {
   george_russell: { name: "George (Babe) Russell", initials: "GR", rel: "GREAT-UNCLE BY MARRIAGE", branch: "tucker", gender: "M", died: "Date unknown", sources: ["23andMe family tree"] },
   barbara_sunter: { name: "Barbara Sunter", initials: "BS", rel: "GREAT-AUNT", branch: "sterlaker", gender: "F", notes: "Married name Hyatt.", sources: ["23andMe family tree"] },
   david_hyatt: { name: "David Hyatt", initials: "DH", rel: "GREAT-UNCLE BY MARRIAGE", branch: "sterlaker", gender: "M", sources: ["23andMe family tree"] },
+  ana_hyatt: { name: "Ana Hyatt", initials: "AH", rel: "1ST COUSIN ONCE REMOVED", branch: "sterlaker", gender: "F", notes: "Married name Camire.", sources: ["Franklin Eccher"] },
+  josh_camire: { name: "Josh Camire", initials: "JC", rel: "1ST COUSIN ONCE REMOVED'S HUSBAND", branch: "sterlaker", gender: "M", sources: ["Franklin Eccher"] },
+  vincent_camire: { name: "Vincent Camire", initials: "VC", rel: "2ND COUSIN", branch: "sterlaker", gender: "M", sources: ["Franklin Eccher"] },
+  alyson_hyatt_johnson: { name: "Alyson Hyatt-Johnson", initials: "AH", rel: "1ST COUSIN ONCE REMOVED", branch: "sterlaker", gender: "F", notes: "Married name Hyatt-Johnson.", sources: ["Franklin Eccher"] },
+  jerry_hyatt_johnson: { name: "Jerry Hyatt-Johnson", initials: "JH", rel: "1ST COUSIN ONCE REMOVED'S HUSBAND", branch: "sterlaker", gender: "M", sources: ["Franklin Eccher"] },
+  cameron_johnson: { name: "Cameron Johnson", initials: "CJ", rel: "2ND COUSIN", branch: "sterlaker", gender: "M", sources: ["Franklin Eccher"] },
   jean_boyack: { name: "Jean Boyack", initials: "JB", rel: "1ST COUSIN TWICE REMOVED", branch: "tucker", gender: "F", notes: "DNA match on 23andMe.", sources: ["23andMe family tree"] },
 
   // === GEN 3 - Great-grandparents ===
@@ -340,7 +346,9 @@ const COUPLES = [
   ['frank_markosek', 'anna_gorcic', []],
   ['anthony_zoleta', 'anna_gorcic', []],
   ['david_young', 'jodi_tucker', []],
-  ['david_hyatt', 'barbara_sunter', []],
+  ['david_hyatt', 'barbara_sunter', ['ana_hyatt', 'alyson_hyatt_johnson']],
+  ['josh_camire', 'ana_hyatt', ['vincent_camire']],
+  ['jerry_hyatt_johnson', 'alyson_hyatt_johnson', ['cameron_johnson']],
   ['john_prazen', 'mary_sunter', []],
   ['amasa_tucker', 'annetta_anderson', []],
   ['amasa_tucker', 'rebecca_winters', []],
